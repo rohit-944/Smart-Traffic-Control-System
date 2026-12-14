@@ -1,4 +1,4 @@
-# Smart-Traffic-Controll-System
+# Smart-Traffic-Control-System
 
 An adaptive traffic signal for a four-way intersection (North, East, South, West). It counts vehicles on each side with **YOLOv8**, sets green times from the queue lengths, and gives priority to emergency vehicles reported in text messages using **NLP**. A second-by-second simulation compares it with a normal fixed-timer signal.
 
@@ -24,7 +24,7 @@ An adaptive traffic signal for a four-way intersection (North, East, South, West
 ## Project structure
 
 ```
-Smart-Traffic-Controll-System/
+Smart-Traffic-Control-System/
 ├── data/
 │   ├── timing_data.csv     # 20,000 rows: vehicles, arrival rate -> green seconds needed
 │   ├── reports.csv         # 3,000 labelled text reports (emergency / normal + side)
@@ -56,8 +56,8 @@ Smart-Traffic-Controll-System/
 Requires **Python 3.10 or newer**.
 
 ```powershell
-git clone https://github.com/rohit-944/Smart-Traffic-Controll-System.git
-cd Smart-Traffic-Controll-System
+git clone https://github.com/rohit-944/Smart-Traffic-Control-System.git
+cd Smart-Traffic-Control-System
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
