@@ -1,0 +1,11 @@
+{
+  "timing_model": {
+    "mae_s": 0.39,
+    "r2": 0.996
+  },
+  "nlp_model": {
+    "heldout_accuracy": 1.0,
+    "handwritten_accuracy": 1.0,
+    "handwritten_side_accuracy": 1.0
+  }
+}

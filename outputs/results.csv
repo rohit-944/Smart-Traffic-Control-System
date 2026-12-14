@@ -1,0 +1,13 @@
+scenario,controller,served,still_waiting,avg_wait_s,max_wait_s,max_queue,emergency_avg_delay_s,emergency_max_delay_s
+light (0.05 veh/s per side),fixed,748,15,45.544117647058826,141,16,0.0,0
+light (0.05 veh/s per side),early-cutoff,757,6,11.726552179656538,36,6,0.0,0
+light (0.05 veh/s per side),ml-timing,757,6,11.807133421400264,37,6,0.0,0
+"uneven (N busy, others light)",fixed,1070,496,410.61869158878505,1920,479,0.0,0
+"uneven (N busy, others light)",early-cutoff,1549,17,42.242091672046485,138,32,0.0,0
+"uneven (N busy, others light)",ml-timing,1541,25,55.774821544451655,157,41,0.0,0
+heavy (0.14 veh/s per side),fixed,1615,419,371.4730650154799,991,139,0.0,0
+heavy (0.14 veh/s per side),early-cutoff,1701,333,285.6249265138154,923,130,0.0,0
+heavy (0.14 veh/s per side),ml-timing,1696,338,297.4204009433962,897,126,0.0,0
+emergency test (light traffic),fixed,748,15,45.544117647058826,141,16,61.0,92
+emergency test (light traffic),early-cutoff,757,6,11.726552179656538,36,6,20.666666666666668,44
+emergency test (light traffic),early-cutoff+emergency,757,6,12.76221928665786,73,8,2.3333333333333335,5

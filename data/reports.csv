@@ -1,0 +1,3001 @@
+text,is_emergency,side
+Police officer directing traffic on the west road,0,W
+report: police van with flashing lights on the west approach,1,W
+Queue of school buss building on the east,0,E
+"update - police van responding, entering from the north",1,N
+Alert: bus parked near the east junction,0,E
+emergency! paramedic car heading to the junction from south,1,S
+pedestrians crossing at the south arm,0,S
+Emergency! paramedic car heading to the junction from west,1,W
+info: a few garbage trucks waiting on the north side,0,N
+"info: medical response vehicle responding, entering from the north",1,N
+alert: auto rickshaw waiting for passengers on the east road,0,E
+"police car responding, entering from the east",1,E
+Report: police officer directing traffic on the east road,0,E
+please give way to the medical response vehicle on the south lane,1,S
+update - bus waiting for passengers on the south road,0,S
+"Update - paramedic car responding, entering from the east",1,E
+pedestrians crossing at the north arm,0,N
+"Info: siren heard, police car on the south road",1,S
+bus broke down on the south approach,0,S
+"Info: siren heard, ambulance on the east road",1,E
+"Update - fire station is near the west road, traffic normal",0,W
+info: urgent: rescue van arriving from the east,1,E
+alert: delivery van broke down on the south approach,0,S
+Update - emergency vehicle coming from south side with siren on,1,S
+"Fire station is near the south road, traffic normal",0,S
+police car coming from south side with siren on,1,S
+road is clear on the south side,0,S
+alert: rescue van approaching from the east,1,E
+Alert: heavy traffic on the north road,0,N
+fire truck with flashing lights on the north approach,1,N
+Heavy traffic on the north road,0,N
+medical response vehicle coming from east side with siren on,1,E
+"ambulance station on the north side, road clear",0,N
+Fire truck rushing to the junction from the north,1,N
+Slow moving tractors on the south road,0,S
+rescue van approaching from the west,1,W
+light traffic from west,0,W
+"alert: fire engine responding, entering from the west",1,W
+police officer directing traffic on the north road,0,N
+please give way to the police van on the south lane,1,S
+traffic moving smoothly from the west,0,W
+"paramedic car responding, entering from the west",1,W
+"Fire station is near the west road, traffic normal",0,W
+emergency! fire truck heading to the junction from north,1,N
+info: truck stopped at the south lane,0,S
+"alert: police van responding, entering from the south",1,S
+report: bike waiting for passengers on the east road,0,E
+rescue van approaching from the north,1,N
+alert: light traffic from east,0,E
+info: fire brigade vehicle approaching from the west,1,W
+Alert: police officer directing traffic on the west road,0,W
+Alert: police van coming from west side with siren on,1,W
+"update - ambulance station on the west side, road clear",0,W
+emergency! emergency vehicle heading to the junction from north,1,N
+police officer directing traffic on the north road,0,N
+"report: siren heard, ambulance on the north road",1,N
+Slow moving cars on the west road,0,W
+Please give way to the rescue van on the north lane,1,N
+"fire station is near the east road, traffic normal",0,E
+info: medical response vehicle coming from east side with siren on,1,E
+report: heavy traffic on the north road,0,N
+alert: fire engine rushing to the junction from the north,1,N
+a few school buss waiting on the south side,0,S
+Alert: police car approaching from the north,1,N
+Info: slow moving cyclists on the south road,0,S
+emergency! fire brigade vehicle heading to the junction from west,1,W
+Update - light traffic from east,0,E
+"siren heard, police van on the east road",1,E
+bus waiting for passengers on the south road,0,S
+Police van approaching from the north,1,N
+Update - slow moving tractors on the south road,0,S
+emergency! police car heading to the junction from north,1,N
+info: tractor parked near the north junction,0,N
+update - fire truck coming from west side with siren on,1,W
+slow moving auto rickshaws on the west road,0,W
+ambulance with flashing lights on the west approach,1,W
+"alert: ambulance station on the east side, road clear",0,E
+fire truck coming from north side with siren on,1,N
+road is clear on the north side,0,N
+info: emergency! medical response vehicle heading to the junction from south,1,S
+Road is clear on the east side,0,E
+"Report: fire engine responding, entering from the south",1,S
+a few garbage trucks waiting on the north side,0,N
+report: urgent: fire truck arriving from the west,1,W
+Info: traffic moving smoothly from the east,0,E
+report: police car coming from east side with siren on,1,E
+Report: a few cyclists waiting on the east side,0,E
+report: paramedic car with flashing lights on the west approach,1,W
+"report: fire station is near the south road, traffic normal",0,S
+Please give way to the rescue van on the east lane,1,E
+"fire station is near the south road, traffic normal",0,S
+"info: fire engine responding, entering from the south",1,S
+info: garbage truck waiting for passengers on the south road,0,S
+Please give way to the ambulance on the north lane,1,N
+info: car parked near the north junction,0,N
+"info: siren heard, fire engine on the south road",1,S
+update - queue of tractors building on the south,0,S
+please give way to the rescue van on the north lane,1,N
+update - taxi parked near the east junction,0,E
+Update - rescue van with flashing lights on the west approach,1,W
+Alert: traffic moving smoothly from the north,0,N
+report: clear the south road for the fire truck,1,S
+report: police officer directing traffic on the south road,0,S
+"Siren heard, fire engine on the north road",1,N
+report: heavy traffic on the south road,0,S
+"alert: fire truck responding, entering from the west",1,W
+update - road is clear on the south side,0,S
+report: fire truck approaching from the west,1,W
+Update - heavy traffic on the north road,0,N
+alert: paramedic car coming from south side with siren on,1,S
+police officer directing traffic on the west road,0,W
+"Alert: emergency vehicle responding, entering from the west",1,W
+report: police officer directing traffic on the south road,0,S
+please give way to the police car on the north lane,1,N
+report: slow moving trucks on the west road,0,W
+Report: ambulance approaching from the north,1,N
+update - queue of scooters building on the north,0,N
+info: urgent: fire truck arriving from the east,1,E
+Queue of bikes building on the west,0,W
+Report: fire truck coming from west side with siren on,1,W
+alert: police officer directing traffic on the west road,0,W
+fire brigade vehicle with flashing lights on the west approach,1,W
+bike waiting for passengers on the south road,0,S
+clear the north road for the ambulance,1,N
+"info: fire station is near the north road, traffic normal",0,N
+urgent: ambulance arriving from the east,1,E
+car waiting for passengers on the north road,0,N
+"Info: police car responding, entering from the north",1,N
+a few delivery vans waiting on the west side,0,W
+"siren heard, ambulance on the south road",1,S
+update - bike parked near the west junction,0,W
+"fire truck responding, entering from the east",1,E
+tractor stopped at the south lane,0,S
+Clear the east road for the paramedic car,1,E
+report: auto rickshaw parked near the east junction,0,E
+"Report: ambulance responding, entering from the east",1,E
+tractor stopped at the north lane,0,N
+"fire brigade vehicle responding, entering from the east",1,E
+alert: light traffic from north,0,N
+fire brigade vehicle with flashing lights on the north approach,1,N
+Truck broke down on the south approach,0,S
+Info: fire engine coming from west side with siren on,1,W
+Alert: queue of cyclists building on the north,0,N
+info: fire engine with flashing lights on the west approach,1,W
+light traffic from east,0,E
+alert: clear the east road for the medical response vehicle,1,E
+Police officer directing traffic on the west road,0,W
+"Medical response vehicle responding, entering from the west",1,W
+police officer directing traffic on the north road,0,N
+medical response vehicle with flashing lights on the east approach,1,E
+queue of tractors building on the east,0,E
+Alert: police van coming from north side with siren on,1,N
+update - road is clear on the south side,0,S
+Police van coming from west side with siren on,1,W
+Pedestrians crossing at the east arm,0,E
+Paramedic car rushing to the junction from the south,1,S
+"ambulance station on the east side, road clear",0,E
+paramedic car rushing to the junction from the south,1,S
+report: queue of buss building on the east,0,E
+report: police van rushing to the junction from the west,1,W
+Alert: bus stopped at the east lane,0,E
+"medical response vehicle responding, entering from the west",1,W
+report: slow moving scooters on the south road,0,S
+alert: emergency! medical response vehicle heading to the junction from east,1,E
+report: traffic moving smoothly from the west,0,W
+Rescue van approaching from the west,1,W
+info: road is clear on the west side,0,W
+fire brigade vehicle coming from north side with siren on,1,N
+pedestrians crossing at the north arm,0,N
+info: urgent: fire engine arriving from the south,1,S
+report: a few tractors waiting on the east side,0,E
+"report: siren heard, emergency vehicle on the west road",1,W
+Alert: delivery van stopped at the west lane,0,W
+"siren heard, police car on the south road",1,S
+report: road is clear on the west side,0,W
+update - emergency! police car heading to the junction from east,1,E
+Alert: heavy traffic on the west road,0,W
+alert: clear the east road for the ambulance,1,E
+light traffic from east,0,E
+Report: clear the south road for the fire brigade vehicle,1,S
+Report: pedestrians crossing at the west arm,0,W
+Urgent: emergency vehicle arriving from the west,1,W
+Auto rickshaw stopped at the north lane,0,N
+"info: siren heard, fire truck on the north road",1,N
+update - pedestrians crossing at the east arm,0,E
+Update - urgent: emergency vehicle arriving from the west,1,W
+police officer directing traffic on the north road,0,N
+Update - ambulance rushing to the junction from the south,1,S
+info: a few trucks waiting on the south side,0,S
+alert: urgent: police van arriving from the east,1,E
+info: taxi parked near the south junction,0,S
+clear the west road for the police car,1,W
+report: heavy traffic on the north road,0,N
+report: medical response vehicle with flashing lights on the north approach,1,N
+a few trucks waiting on the north side,0,N
+report: police car with flashing lights on the east approach,1,E
+queue of tractors building on the west,0,W
+emergency! police car heading to the junction from east,1,E
+"ambulance station on the south side, road clear",0,S
+update - please give way to the police van on the north lane,1,N
+info: bike waiting for passengers on the east road,0,E
+Please give way to the police van on the west lane,1,W
+Pedestrians crossing at the north arm,0,N
+urgent: police car arriving from the west,1,W
+update - taxi waiting for passengers on the north road,0,N
+Alert: fire brigade vehicle coming from north side with siren on,1,N
+alert: light traffic from south,0,S
+urgent: police car arriving from the south,1,S
+alert: light traffic from south,0,S
+"update - siren heard, ambulance on the east road",1,E
+pedestrians crossing at the south arm,0,S
+"update - siren heard, fire engine on the west road",1,W
+info: police officer directing traffic on the east road,0,E
+"police car responding, entering from the west",1,W
+police officer directing traffic on the east road,0,E
+update - emergency! fire truck heading to the junction from east,1,E
+Delivery van broke down on the south approach,0,S
+alert: please give way to the fire engine on the east lane,1,E
+alert: queue of auto rickshaws building on the west,0,W
+"report: siren heard, rescue van on the south road",1,S
+report: police officer directing traffic on the south road,0,S
+alert: emergency vehicle approaching from the east,1,E
+alert: slow moving delivery vans on the east road,0,E
+Alert: emergency vehicle rushing to the junction from the east,1,E
+Update - slow moving cyclists on the north road,0,N
+report: clear the east road for the ambulance,1,E
+Light traffic from north,0,N
+ambulance coming from south side with siren on,1,S
+report: truck stopped at the west lane,0,W
+alert: fire engine rushing to the junction from the south,1,S
+report: road is clear on the west side,0,W
+rescue van approaching from the west,1,W
+Update - car stopped at the west lane,0,W
+emergency vehicle coming from east side with siren on,1,E
+info: light traffic from east,0,E
+info: fire brigade vehicle coming from east side with siren on,1,E
+update - school bus waiting for passengers on the west road,0,W
+clear the south road for the fire brigade vehicle,1,S
+Bus broke down on the north approach,0,N
+update - emergency! police car heading to the junction from east,1,E
+info: slow moving bikes on the west road,0,W
+update - police van approaching from the west,1,W
+update - heavy traffic on the west road,0,W
+Alert: emergency! fire brigade vehicle heading to the junction from north,1,N
+Car broke down on the south approach,0,S
+alert: rescue van rushing to the junction from the north,1,N
+info: traffic moving smoothly from the south,0,S
+Police van with flashing lights on the south approach,1,S
+update - police officer directing traffic on the south road,0,S
+"siren heard, fire engine on the south road",1,S
+Update - pedestrians crossing at the north arm,0,N
+Alert: clear the south road for the police van,1,S
+update - police officer directing traffic on the west road,0,W
+Update - fire engine approaching from the east,1,E
+alert: slow moving cars on the east road,0,E
+"police car responding, entering from the south",1,S
+Update - school bus parked near the west junction,0,W
+"update - fire truck responding, entering from the east",1,E
+police officer directing traffic on the west road,0,W
+police van with flashing lights on the north approach,1,N
+alert: slow moving trucks on the south road,0,S
+paramedic car approaching from the east,1,E
+slow moving delivery vans on the west road,0,W
+"police car responding, entering from the west",1,W
+alert: traffic moving smoothly from the east,0,E
+update - police car approaching from the west,1,W
+tractor stopped at the south lane,0,S
+info: emergency! paramedic car heading to the junction from east,1,E
+report: light traffic from north,0,N
+police van with flashing lights on the west approach,1,W
+pedestrians crossing at the south arm,0,S
+police van approaching from the west,1,W
+alert: road is clear on the west side,0,W
+"medical response vehicle responding, entering from the north",1,N
+pedestrians crossing at the east arm,0,E
+Update - medical response vehicle with flashing lights on the north approach,1,N
+Pedestrians crossing at the north arm,0,N
+Report: paramedic car coming from east side with siren on,1,E
+slow moving tractors on the north road,0,N
+Update - fire engine with flashing lights on the south approach,1,S
+Queue of cars building on the south,0,S
+alert: emergency! ambulance heading to the junction from east,1,E
+"alert: fire station is near the north road, traffic normal",0,N
+"info: siren heard, emergency vehicle on the west road",1,W
+a few taxis waiting on the north side,0,N
+alert: emergency vehicle rushing to the junction from the east,1,E
+queue of delivery vans building on the south,0,S
+please give way to the fire engine on the west lane,1,W
+traffic moving smoothly from the east,0,E
+alert: police car coming from south side with siren on,1,S
+Update - police officer directing traffic on the east road,0,E
+"info: siren heard, medical response vehicle on the south road",1,S
+"Fire station is near the north road, traffic normal",0,N
+update - fire brigade vehicle coming from north side with siren on,1,N
+update - slow moving tractors on the west road,0,W
+"Siren heard, emergency vehicle on the north road",1,N
+Update - heavy traffic on the east road,0,E
+info: police van approaching from the west,1,W
+pedestrians crossing at the north arm,0,N
+report: ambulance with flashing lights on the north approach,1,N
+update - traffic moving smoothly from the south,0,S
+fire engine with flashing lights on the west approach,1,W
+light traffic from south,0,S
+Emergency vehicle approaching from the north,1,N
+info: slow moving delivery vans on the north road,0,N
+Info: emergency! fire truck heading to the junction from west,1,W
+police officer directing traffic on the west road,0,W
+emergency vehicle coming from north side with siren on,1,N
+update - heavy traffic on the west road,0,W
+report: ambulance approaching from the south,1,S
+info: school bus stopped at the east lane,0,E
+"emergency vehicle responding, entering from the east",1,E
+heavy traffic on the west road,0,W
+"Siren heard, police car on the south road",1,S
+Update - auto rickshaw broke down on the west approach,0,W
+"siren heard, rescue van on the north road",1,N
+car stopped at the east lane,0,E
+info: ambulance approaching from the north,1,N
+alert: police officer directing traffic on the east road,0,E
+update - fire brigade vehicle with flashing lights on the north approach,1,N
+truck waiting for passengers on the south road,0,S
+Please give way to the fire brigade vehicle on the east lane,1,E
+Report: a few tractors waiting on the south side,0,S
+urgent: fire brigade vehicle arriving from the west,1,W
+"ambulance station on the west side, road clear",0,W
+Update - please give way to the emergency vehicle on the south lane,1,S
+"Ambulance station on the west side, road clear",0,W
+update - fire truck with flashing lights on the south approach,1,S
+Report: garbage truck stopped at the north lane,0,N
+fire brigade vehicle with flashing lights on the west approach,1,W
+school bus stopped at the west lane,0,W
+"info: police van responding, entering from the east",1,E
+alert: slow moving school buss on the south road,0,S
+please give way to the ambulance on the west lane,1,W
+update - garbage truck stopped at the south lane,0,S
+update - police van approaching from the west,1,W
+Alert: tractor parked near the west junction,0,W
+"update - siren heard, fire truck on the east road",1,E
+report: road is clear on the north side,0,N
+alert: paramedic car with flashing lights on the north approach,1,N
+Truck stopped at the east lane,0,E
+update - emergency! emergency vehicle heading to the junction from east,1,E
+info: traffic moving smoothly from the south,0,S
+fire engine rushing to the junction from the west,1,W
+queue of garbage trucks building on the south,0,S
+urgent: fire brigade vehicle arriving from the south,1,S
+report: queue of bikes building on the west,0,W
+"siren heard, fire engine on the north road",1,N
+Alert: scooter waiting for passengers on the north road,0,N
+rescue van rushing to the junction from the north,1,N
+heavy traffic on the north road,0,N
+alert: clear the west road for the fire truck,1,W
+info: traffic moving smoothly from the south,0,S
+info: please give way to the paramedic car on the east lane,1,E
+Info: heavy traffic on the east road,0,E
+"report: police car responding, entering from the west",1,W
+Update - car parked near the west junction,0,W
+"Update - siren heard, medical response vehicle on the west road",1,W
+"alert: ambulance station on the west side, road clear",0,W
+info: urgent: paramedic car arriving from the south,1,S
+pedestrians crossing at the west arm,0,W
+Report: please give way to the fire brigade vehicle on the west lane,1,W
+queue of auto rickshaws building on the east,0,E
+emergency! fire truck heading to the junction from east,1,E
+queue of buss building on the west,0,W
+fire engine rushing to the junction from the north,1,N
+info: traffic moving smoothly from the east,0,E
+info: ambulance approaching from the east,1,E
+garbage truck waiting for passengers on the west road,0,W
+Alert: clear the south road for the fire truck,1,S
+Bike broke down on the east approach,0,E
+Clear the west road for the paramedic car,1,W
+pedestrians crossing at the south arm,0,S
+"siren heard, police car on the west road",1,W
+traffic moving smoothly from the west,0,W
+fire brigade vehicle coming from east side with siren on,1,E
+alert: light traffic from west,0,W
+police van with flashing lights on the south approach,1,S
+"report: fire station is near the south road, traffic normal",0,S
+emergency! fire engine heading to the junction from north,1,N
+"Report: ambulance station on the east side, road clear",0,E
+update - medical response vehicle with flashing lights on the west approach,1,W
+update - traffic moving smoothly from the east,0,E
+Alert: clear the east road for the paramedic car,1,E
+slow moving tractors on the west road,0,W
+Info: rescue van approaching from the west,1,W
+alert: truck parked near the north junction,0,N
+"Siren heard, emergency vehicle on the north road",1,N
+Update - heavy traffic on the north road,0,N
+"Rescue van responding, entering from the north",1,N
+update - light traffic from west,0,W
+paramedic car coming from west side with siren on,1,W
+"report: ambulance station on the east side, road clear",0,E
+report: police car with flashing lights on the north approach,1,N
+pedestrians crossing at the north arm,0,N
+Alert: clear the south road for the medical response vehicle,1,S
+Alert: bus parked near the north junction,0,N
+"info: siren heard, rescue van on the north road",1,N
+alert: light traffic from west,0,W
+please give way to the paramedic car on the west lane,1,W
+report: a few taxis waiting on the west side,0,W
+please give way to the emergency vehicle on the west lane,1,W
+update - a few cyclists waiting on the west side,0,W
+emergency! police car heading to the junction from east,1,E
+alert: heavy traffic on the west road,0,W
+Report: emergency! police car heading to the junction from west,1,W
+school bus broke down on the west approach,0,W
+emergency! rescue van heading to the junction from south,1,S
+update - light traffic from north,0,N
+Fire engine approaching from the north,1,N
+report: police officer directing traffic on the east road,0,E
+emergency! police car heading to the junction from west,1,W
+"info: ambulance station on the south side, road clear",0,S
+"update - siren heard, paramedic car on the south road",1,S
+alert: scooter stopped at the west lane,0,W
+"Medical response vehicle responding, entering from the east",1,E
+Queue of garbage trucks building on the south,0,S
+"report: siren heard, police car on the north road",1,N
+traffic moving smoothly from the east,0,E
+report: emergency vehicle rushing to the junction from the west,1,W
+info: slow moving taxis on the east road,0,E
+alert: medical response vehicle with flashing lights on the west approach,1,W
+a few school buss waiting on the west side,0,W
+alert: medical response vehicle with flashing lights on the east approach,1,E
+car waiting for passengers on the south road,0,S
+update - rescue van with flashing lights on the north approach,1,N
+Alert: queue of trucks building on the west,0,W
+please give way to the medical response vehicle on the east lane,1,E
+alert: a few cyclists waiting on the north side,0,N
+update - urgent: fire brigade vehicle arriving from the north,1,N
+a few garbage trucks waiting on the south side,0,S
+"update - ambulance responding, entering from the east",1,E
+Delivery van stopped at the south lane,0,S
+report: police car rushing to the junction from the west,1,W
+light traffic from south,0,S
+"alert: siren heard, emergency vehicle on the north road",1,N
+report: a few taxis waiting on the west side,0,W
+report: fire truck approaching from the west,1,W
+Police officer directing traffic on the east road,0,E
+Alert: urgent: ambulance arriving from the west,1,W
+a few auto rickshaws waiting on the west side,0,W
+please give way to the paramedic car on the east lane,1,E
+Info: delivery van stopped at the north lane,0,N
+clear the south road for the fire engine,1,S
+report: pedestrians crossing at the north arm,0,N
+rescue van rushing to the junction from the north,1,N
+update - car broke down on the east approach,0,E
+update - clear the east road for the fire truck,1,E
+alert: garbage truck stopped at the east lane,0,E
+alert: urgent: rescue van arriving from the west,1,W
+alert: bike stopped at the south lane,0,S
+please give way to the police car on the south lane,1,S
+update - bike stopped at the south lane,0,S
+emergency vehicle coming from north side with siren on,1,N
+Update - heavy traffic on the south road,0,S
+"siren heard, police van on the north road",1,N
+"fire station is near the south road, traffic normal",0,S
+update - fire truck coming from west side with siren on,1,W
+bike stopped at the south lane,0,S
+Info: ambulance approaching from the south,1,S
+a few scooters waiting on the south side,0,S
+info: police car approaching from the south,1,S
+cyclist parked near the east junction,0,E
+Rescue van rushing to the junction from the west,1,W
+"report: ambulance station on the south side, road clear",0,S
+emergency vehicle with flashing lights on the north approach,1,N
+Report: delivery van waiting for passengers on the east road,0,E
+Info: fire truck rushing to the junction from the north,1,N
+info: car broke down on the east approach,0,E
+paramedic car coming from west side with siren on,1,W
+report: road is clear on the south side,0,S
+"Siren heard, paramedic car on the north road",1,N
+Info: light traffic from east,0,E
+Please give way to the ambulance on the south lane,1,S
+"Ambulance station on the west side, road clear",0,W
+"Alert: fire engine responding, entering from the east",1,E
+Alert: police officer directing traffic on the south road,0,S
+Report: urgent: ambulance arriving from the west,1,W
+update - light traffic from west,0,W
+"Update - siren heard, fire truck on the north road",1,N
+heavy traffic on the north road,0,N
+fire brigade vehicle rushing to the junction from the west,1,W
+Info: bus waiting for passengers on the south road,0,S
+info: urgent: ambulance arriving from the east,1,E
+delivery van waiting for passengers on the north road,0,N
+"Paramedic car responding, entering from the east",1,E
+slow moving scooters on the east road,0,E
+Please give way to the police van on the south lane,1,S
+pedestrians crossing at the east arm,0,E
+"Info: siren heard, medical response vehicle on the west road",1,W
+update - slow moving scooters on the south road,0,S
+alert: please give way to the police van on the west lane,1,W
+Light traffic from east,0,E
+info: please give way to the fire engine on the east lane,1,E
+"ambulance station on the west side, road clear",0,W
+info: please give way to the ambulance on the west lane,1,W
+Garbage truck broke down on the south approach,0,S
+info: ambulance rushing to the junction from the north,1,N
+alert: pedestrians crossing at the east arm,0,E
+ambulance approaching from the south,1,S
+"Info: fire station is near the east road, traffic normal",0,E
+clear the west road for the emergency vehicle,1,W
+Info: car waiting for passengers on the north road,0,N
+info: clear the south road for the police car,1,S
+Info: slow moving school buss on the east road,0,E
+"update - rescue van responding, entering from the east",1,E
+"ambulance station on the east side, road clear",0,E
+"siren heard, paramedic car on the north road",1,N
+info: traffic moving smoothly from the south,0,S
+clear the north road for the fire engine,1,N
+update - delivery van broke down on the south approach,0,S
+info: medical response vehicle coming from south side with siren on,1,S
+update - queue of bikes building on the north,0,N
+update - fire engine with flashing lights on the west approach,1,W
+info: traffic moving smoothly from the east,0,E
+"Info: fire truck responding, entering from the north",1,N
+Alert: scooter parked near the west junction,0,W
+Info: police van rushing to the junction from the west,1,W
+Info: queue of taxis building on the south,0,S
+"info: ambulance responding, entering from the north",1,N
+info: road is clear on the north side,0,N
+clear the north road for the fire engine,1,N
+report: heavy traffic on the east road,0,E
+info: rescue van approaching from the north,1,N
+info: road is clear on the south side,0,S
+emergency! paramedic car heading to the junction from north,1,N
+update - traffic moving smoothly from the east,0,E
+"Medical response vehicle responding, entering from the north",1,N
+road is clear on the east side,0,E
+please give way to the fire truck on the north lane,1,N
+info: police officer directing traffic on the east road,0,E
+emergency vehicle coming from east side with siren on,1,E
+"fire station is near the south road, traffic normal",0,S
+Emergency vehicle coming from north side with siren on,1,N
+report: traffic moving smoothly from the south,0,S
+report: emergency vehicle coming from north side with siren on,1,N
+update - queue of delivery vans building on the west,0,W
+alert: urgent: fire engine arriving from the north,1,N
+Bus stopped at the south lane,0,S
+"Alert: fire truck responding, entering from the west",1,W
+pedestrians crossing at the south arm,0,S
+info: rescue van with flashing lights on the west approach,1,W
+queue of auto rickshaws building on the west,0,W
+emergency vehicle with flashing lights on the north approach,1,N
+light traffic from north,0,N
+rescue van with flashing lights on the south approach,1,S
+Heavy traffic on the north road,0,N
+"siren heard, emergency vehicle on the south road",1,S
+Info: heavy traffic on the west road,0,W
+clear the west road for the fire engine,1,W
+queue of scooters building on the west,0,W
+"medical response vehicle responding, entering from the south",1,S
+info: pedestrians crossing at the west arm,0,W
+"medical response vehicle responding, entering from the east",1,E
+pedestrians crossing at the west arm,0,W
+Report: urgent: emergency vehicle arriving from the west,1,W
+update - truck parked near the east junction,0,E
+update - emergency! police car heading to the junction from south,1,S
+slow moving trucks on the east road,0,E
+update - please give way to the fire engine on the south lane,1,S
+"Report: ambulance station on the north side, road clear",0,N
+"Update - emergency vehicle responding, entering from the east",1,E
+Queue of delivery vans building on the north,0,N
+please give way to the police car on the south lane,1,S
+Car waiting for passengers on the south road,0,S
+"info: fire engine responding, entering from the east",1,E
+taxi parked near the north junction,0,N
+clear the west road for the fire brigade vehicle,1,W
+"ambulance station on the north side, road clear",0,N
+"report: paramedic car responding, entering from the south",1,S
+"Fire station is near the west road, traffic normal",0,W
+update - fire truck coming from north side with siren on,1,N
+cyclist waiting for passengers on the south road,0,S
+Info: ambulance approaching from the east,1,E
+info: a few cyclists waiting on the south side,0,S
+"update - rescue van responding, entering from the east",1,E
+bike parked near the east junction,0,E
+"Siren heard, fire engine on the east road",1,E
+Update - garbage truck stopped at the south lane,0,S
+"Siren heard, fire brigade vehicle on the north road",1,N
+alert: slow moving taxis on the north road,0,N
+alert: fire truck rushing to the junction from the east,1,E
+Alert: police officer directing traffic on the south road,0,S
+Alert: urgent: rescue van arriving from the east,1,E
+Update - delivery van stopped at the east lane,0,E
+report: urgent: fire engine arriving from the south,1,S
+alert: light traffic from west,0,W
+Report: emergency vehicle coming from east side with siren on,1,E
+update - light traffic from south,0,S
+update - fire truck with flashing lights on the east approach,1,E
+alert: queue of school buss building on the north,0,N
+"siren heard, fire brigade vehicle on the west road",1,W
+Alert: police officer directing traffic on the east road,0,E
+Update - clear the west road for the fire brigade vehicle,1,W
+report: garbage truck waiting for passengers on the west road,0,W
+update - police van approaching from the east,1,E
+light traffic from west,0,W
+Report: paramedic car coming from north side with siren on,1,N
+Scooter waiting for passengers on the west road,0,W
+update - urgent: fire truck arriving from the east,1,E
+"ambulance station on the north side, road clear",0,N
+emergency! fire truck heading to the junction from east,1,E
+Update - queue of school buss building on the north,0,N
+"info: fire brigade vehicle responding, entering from the west",1,W
+alert: traffic moving smoothly from the south,0,S
+info: clear the north road for the emergency vehicle,1,N
+light traffic from north,0,N
+fire engine approaching from the east,1,E
+info: pedestrians crossing at the north arm,0,N
+Alert: clear the west road for the police van,1,W
+"fire station is near the north road, traffic normal",0,N
+report: urgent: fire engine arriving from the north,1,N
+"Report: fire station is near the east road, traffic normal",0,E
+"update - siren heard, fire truck on the south road",1,S
+slow moving trucks on the north road,0,N
+Fire brigade vehicle with flashing lights on the west approach,1,W
+Alert: scooter parked near the north junction,0,N
+"Medical response vehicle responding, entering from the east",1,E
+"Report: ambulance station on the east side, road clear",0,E
+fire engine coming from east side with siren on,1,E
+"Info: ambulance station on the west side, road clear",0,W
+"alert: fire truck responding, entering from the west",1,W
+a few delivery vans waiting on the north side,0,N
+"report: fire truck responding, entering from the north",1,N
+info: taxi waiting for passengers on the south road,0,S
+alert: rescue van coming from east side with siren on,1,E
+Alert: scooter broke down on the east approach,0,E
+"alert: siren heard, rescue van on the east road",1,E
+"fire station is near the east road, traffic normal",0,E
+Fire truck coming from east side with siren on,1,E
+update - pedestrians crossing at the west arm,0,W
+info: fire engine coming from north side with siren on,1,N
+slow moving auto rickshaws on the north road,0,N
+Alert: police van approaching from the west,1,W
+Pedestrians crossing at the north arm,0,N
+Info: emergency! emergency vehicle heading to the junction from east,1,E
+update - road is clear on the south side,0,S
+alert: clear the east road for the rescue van,1,E
+"Ambulance station on the west side, road clear",0,W
+info: urgent: police van arriving from the south,1,S
+delivery van stopped at the south lane,0,S
+update - police van approaching from the west,1,W
+info: cyclist broke down on the west approach,0,W
+"Siren heard, ambulance on the east road",1,E
+bike waiting for passengers on the west road,0,W
+Report: paramedic car rushing to the junction from the west,1,W
+Alert: school bus parked near the west junction,0,W
+Alert: fire truck rushing to the junction from the south,1,S
+alert: slow moving cyclists on the south road,0,S
+Alert: fire engine with flashing lights on the south approach,1,S
+report: police officer directing traffic on the south road,0,S
+report: fire brigade vehicle with flashing lights on the south approach,1,S
+info: a few taxis waiting on the north side,0,N
+info: paramedic car approaching from the north,1,N
+alert: light traffic from west,0,W
+Update - police van approaching from the west,1,W
+update - queue of buss building on the south,0,S
+Fire engine approaching from the south,1,S
+truck broke down on the south approach,0,S
+paramedic car rushing to the junction from the west,1,W
+Heavy traffic on the west road,0,W
+paramedic car rushing to the junction from the east,1,E
+"ambulance station on the south side, road clear",0,S
+Info: police car approaching from the south,1,S
+school bus broke down on the east approach,0,E
+emergency! rescue van heading to the junction from east,1,E
+A few buss waiting on the north side,0,N
+alert: urgent: police van arriving from the west,1,W
+update - traffic moving smoothly from the west,0,W
+"alert: siren heard, fire brigade vehicle on the south road",1,S
+pedestrians crossing at the west arm,0,W
+alert: emergency! medical response vehicle heading to the junction from south,1,S
+Info: slow moving bikes on the south road,0,S
+Alert: emergency! emergency vehicle heading to the junction from east,1,E
+pedestrians crossing at the west arm,0,W
+alert: medical response vehicle coming from north side with siren on,1,N
+alert: light traffic from east,0,E
+report: medical response vehicle approaching from the east,1,E
+slow moving cars on the west road,0,W
+Alert: emergency! fire engine heading to the junction from north,1,N
+Pedestrians crossing at the west arm,0,W
+alert: please give way to the medical response vehicle on the north lane,1,N
+light traffic from north,0,N
+Alert: emergency! paramedic car heading to the junction from west,1,W
+report: a few auto rickshaws waiting on the north side,0,N
+report: urgent: police van arriving from the west,1,W
+Alert: traffic moving smoothly from the north,0,N
+"alert: siren heard, fire brigade vehicle on the west road",1,W
+alert: cyclist waiting for passengers on the west road,0,W
+please give way to the emergency vehicle on the west lane,1,W
+report: slow moving cars on the east road,0,E
+Alert: fire truck rushing to the junction from the west,1,W
+light traffic from south,0,S
+"siren heard, medical response vehicle on the east road",1,E
+pedestrians crossing at the east arm,0,E
+alert: paramedic car approaching from the east,1,E
+report: bike stopped at the west lane,0,W
+"siren heard, medical response vehicle on the north road",1,N
+report: traffic moving smoothly from the north,0,N
+Report: police van rushing to the junction from the south,1,S
+Slow moving delivery vans on the south road,0,S
+alert: urgent: medical response vehicle arriving from the south,1,S
+Report: road is clear on the east side,0,E
+clear the north road for the ambulance,1,N
+Heavy traffic on the north road,0,N
+Update - emergency! fire truck heading to the junction from east,1,E
+police officer directing traffic on the east road,0,E
+report: urgent: fire truck arriving from the north,1,N
+info: garbage truck broke down on the north approach,0,N
+please give way to the fire truck on the east lane,1,E
+queue of school buss building on the west,0,W
+please give way to the police car on the north lane,1,N
+"update - ambulance station on the west side, road clear",0,W
+update - police car rushing to the junction from the west,1,W
+info: pedestrians crossing at the east arm,0,E
+update - emergency vehicle rushing to the junction from the south,1,S
+heavy traffic on the north road,0,N
+"siren heard, fire engine on the east road",1,E
+traffic moving smoothly from the west,0,W
+alert: fire engine approaching from the east,1,E
+light traffic from south,0,S
+"Siren heard, police van on the west road",1,W
+Alert: pedestrians crossing at the north arm,0,N
+info: police van coming from west side with siren on,1,W
+queue of auto rickshaws building on the west,0,W
+info: ambulance with flashing lights on the east approach,1,E
+Police officer directing traffic on the south road,0,S
+alert: emergency vehicle coming from south side with siren on,1,S
+info: light traffic from south,0,S
+info: emergency vehicle rushing to the junction from the east,1,E
+delivery van stopped at the north lane,0,N
+info: police van with flashing lights on the north approach,1,N
+car parked near the north junction,0,N
+Report: clear the east road for the fire engine,1,E
+"alert: ambulance station on the east side, road clear",0,E
+alert: emergency! paramedic car heading to the junction from east,1,E
+"Fire station is near the south road, traffic normal",0,S
+emergency vehicle with flashing lights on the north approach,1,N
+alert: scooter waiting for passengers on the east road,0,E
+"alert: ambulance responding, entering from the west",1,W
+report: pedestrians crossing at the east arm,0,E
+"alert: siren heard, fire engine on the west road",1,W
+"alert: fire station is near the west road, traffic normal",0,W
+alert: fire truck rushing to the junction from the east,1,E
+Garbage truck parked near the north junction,0,N
+Report: fire engine rushing to the junction from the east,1,E
+alert: slow moving taxis on the west road,0,W
+update - police van coming from west side with siren on,1,W
+report: bike waiting for passengers on the south road,0,S
+Update - emergency! paramedic car heading to the junction from north,1,N
+info: scooter waiting for passengers on the south road,0,S
+Update - fire brigade vehicle approaching from the north,1,N
+car waiting for passengers on the south road,0,S
+update - please give way to the emergency vehicle on the west lane,1,W
+alert: queue of garbage trucks building on the west,0,W
+"info: fire engine responding, entering from the west",1,W
+pedestrians crossing at the north arm,0,N
+urgent: fire truck arriving from the north,1,N
+report: traffic moving smoothly from the west,0,W
+"info: siren heard, medical response vehicle on the west road",1,W
+alert: auto rickshaw broke down on the south approach,0,S
+Update - emergency vehicle approaching from the east,1,E
+Update - school bus parked near the north junction,0,N
+Clear the north road for the police car,1,N
+Update - a few cyclists waiting on the west side,0,W
+"Update - fire engine responding, entering from the west",1,W
+report: slow moving school buss on the south road,0,S
+clear the north road for the fire truck,1,N
+scooter parked near the north junction,0,N
+"alert: siren heard, ambulance on the south road",1,S
+Road is clear on the west side,0,W
+alert: emergency! fire brigade vehicle heading to the junction from south,1,S
+Info: tractor stopped at the west lane,0,W
+urgent: police van arriving from the west,1,W
+slow moving auto rickshaws on the west road,0,W
+clear the west road for the police car,1,W
+Info: auto rickshaw waiting for passengers on the east road,0,E
+update - paramedic car coming from east side with siren on,1,E
+alert: bus stopped at the south lane,0,S
+clear the south road for the fire truck,1,S
+info: auto rickshaw parked near the south junction,0,S
+Alert: urgent: police van arriving from the north,1,N
+truck broke down on the east approach,0,E
+report: ambulance coming from south side with siren on,1,S
+Alert: delivery van broke down on the west approach,0,W
+fire truck approaching from the east,1,E
+Pedestrians crossing at the west arm,0,W
+info: urgent: police van arriving from the north,1,N
+Alert: queue of delivery vans building on the east,0,E
+"siren heard, fire brigade vehicle on the south road",1,S
+"info: ambulance station on the east side, road clear",0,E
+alert: please give way to the emergency vehicle on the east lane,1,E
+report: slow moving taxis on the north road,0,N
+emergency! ambulance heading to the junction from south,1,S
+Light traffic from west,0,W
+fire truck with flashing lights on the west approach,1,W
+Slow moving school buss on the north road,0,N
+update - emergency! emergency vehicle heading to the junction from south,1,S
+"alert: ambulance station on the west side, road clear",0,W
+alert: rescue van approaching from the south,1,S
+update - truck parked near the east junction,0,E
+Medical response vehicle rushing to the junction from the north,1,N
+update - queue of taxis building on the west,0,W
+update - emergency vehicle with flashing lights on the west approach,1,W
+slow moving delivery vans on the east road,0,E
+Emergency! fire engine heading to the junction from north,1,N
+"info: fire station is near the north road, traffic normal",0,N
+Alert: clear the north road for the police van,1,N
+Info: traffic moving smoothly from the north,0,N
+alert: clear the east road for the fire brigade vehicle,1,E
+"ambulance station on the south side, road clear",0,S
+"Update - police car responding, entering from the north",1,N
+Report: car waiting for passengers on the west road,0,W
+Alert: rescue van coming from east side with siren on,1,E
+police officer directing traffic on the south road,0,S
+report: clear the west road for the paramedic car,1,W
+report: queue of bikes building on the south,0,S
+report: emergency vehicle with flashing lights on the south approach,1,S
+"Ambulance station on the south side, road clear",0,S
+report: fire brigade vehicle rushing to the junction from the west,1,W
+"Report: ambulance station on the east side, road clear",0,E
+"police car responding, entering from the east",1,E
+queue of taxis building on the south,0,S
+report: emergency! fire truck heading to the junction from east,1,E
+info: bus stopped at the west lane,0,W
+Update - fire truck coming from north side with siren on,1,N
+Traffic moving smoothly from the east,0,E
+emergency! fire engine heading to the junction from west,1,W
+info: pedestrians crossing at the east arm,0,E
+"Police van responding, entering from the west",1,W
+Alert: truck waiting for passengers on the north road,0,N
+emergency vehicle rushing to the junction from the south,1,S
+Info: queue of buss building on the south,0,S
+police car approaching from the north,1,N
+report: police officer directing traffic on the east road,0,E
+update - medical response vehicle coming from south side with siren on,1,S
+road is clear on the east side,0,E
+paramedic car coming from east side with siren on,1,E
+Alert: police officer directing traffic on the north road,0,N
+please give way to the rescue van on the east lane,1,E
+"fire station is near the west road, traffic normal",0,W
+emergency! police van heading to the junction from south,1,S
+Info: police officer directing traffic on the north road,0,N
+Update - clear the south road for the police van,1,S
+heavy traffic on the west road,0,W
+Info: police van approaching from the west,1,W
+info: a few tractors waiting on the east side,0,E
+report: please give way to the fire engine on the west lane,1,W
+update - garbage truck stopped at the south lane,0,S
+Fire truck coming from east side with siren on,1,E
+"info: ambulance station on the west side, road clear",0,W
+Fire brigade vehicle approaching from the east,1,E
+alert: taxi broke down on the south approach,0,S
+report: medical response vehicle rushing to the junction from the north,1,N
+"alert: ambulance station on the east side, road clear",0,E
+update - clear the west road for the police car,1,W
+Alert: garbage truck stopped at the east lane,0,E
+clear the north road for the fire brigade vehicle,1,N
+Info: cyclist waiting for passengers on the south road,0,S
+Info: fire truck approaching from the west,1,W
+road is clear on the west side,0,W
+please give way to the fire truck on the east lane,1,E
+update - queue of garbage trucks building on the west,0,W
+"update - siren heard, rescue van on the east road",1,E
+police officer directing traffic on the west road,0,W
+Alert: ambulance coming from west side with siren on,1,W
+info: delivery van stopped at the east lane,0,E
+"Rescue van responding, entering from the south",1,S
+"ambulance station on the north side, road clear",0,N
+"police van responding, entering from the east",1,E
+a few auto rickshaws waiting on the south side,0,S
+Update - police van coming from south side with siren on,1,S
+info: car waiting for passengers on the north road,0,N
+fire brigade vehicle approaching from the west,1,W
+car parked near the west junction,0,W
+alert: please give way to the fire truck on the west lane,1,W
+police officer directing traffic on the north road,0,N
+Urgent: paramedic car arriving from the east,1,E
+Info: road is clear on the north side,0,N
+alert: emergency vehicle approaching from the west,1,W
+"info: ambulance station on the east side, road clear",0,E
+report: fire brigade vehicle approaching from the east,1,E
+"fire station is near the north road, traffic normal",0,N
+"Police car responding, entering from the east",1,E
+auto rickshaw parked near the north junction,0,N
+"alert: siren heard, rescue van on the east road",1,E
+info: road is clear on the north side,0,N
+"Info: siren heard, fire brigade vehicle on the west road",1,W
+alert: taxi stopped at the west lane,0,W
+Update - rescue van approaching from the south,1,S
+update - truck broke down on the west approach,0,W
+"Siren heard, fire engine on the north road",1,N
+alert: cyclist stopped at the north lane,0,N
+Please give way to the fire brigade vehicle on the east lane,1,E
+Update - car stopped at the south lane,0,S
+"info: police van responding, entering from the west",1,W
+Update - police officer directing traffic on the north road,0,N
+report: police van coming from south side with siren on,1,S
+Alert: heavy traffic on the south road,0,S
+Urgent: emergency vehicle arriving from the south,1,S
+Report: light traffic from east,0,E
+"Report: siren heard, emergency vehicle on the south road",1,S
+Alert: queue of tractors building on the north,0,N
+Alert: please give way to the police van on the east lane,1,E
+alert: queue of tractors building on the north,0,N
+"siren heard, fire truck on the east road",1,E
+Delivery van stopped at the south lane,0,S
+Info: medical response vehicle coming from east side with siren on,1,E
+auto rickshaw parked near the west junction,0,W
+Update - emergency! emergency vehicle heading to the junction from east,1,E
+road is clear on the west side,0,W
+Emergency! fire engine heading to the junction from south,1,S
+Cyclist broke down on the north approach,0,N
+police car with flashing lights on the north approach,1,N
+traffic moving smoothly from the west,0,W
+"report: ambulance responding, entering from the north",1,N
+queue of auto rickshaws building on the west,0,W
+"siren heard, fire truck on the east road",1,E
+report: auto rickshaw parked near the east junction,0,E
+"update - siren heard, rescue van on the west road",1,W
+Info: scooter stopped at the south lane,0,S
+paramedic car coming from east side with siren on,1,E
+alert: a few garbage trucks waiting on the east side,0,E
+update - emergency! paramedic car heading to the junction from north,1,N
+Update - auto rickshaw parked near the west junction,0,W
+update - police van with flashing lights on the north approach,1,N
+pedestrians crossing at the east arm,0,E
+emergency! fire engine heading to the junction from north,1,N
+"ambulance station on the west side, road clear",0,W
+medical response vehicle rushing to the junction from the south,1,S
+info: traffic moving smoothly from the south,0,S
+Clear the south road for the fire brigade vehicle,1,S
+road is clear on the south side,0,S
+Report: clear the north road for the ambulance,1,N
+Update - heavy traffic on the east road,0,E
+Update - clear the east road for the police car,1,E
+traffic moving smoothly from the east,0,E
+Report: fire truck approaching from the south,1,S
+alert: light traffic from west,0,W
+"siren heard, ambulance on the north road",1,N
+Info: a few auto rickshaws waiting on the north side,0,N
+urgent: medical response vehicle arriving from the east,1,E
+update - scooter waiting for passengers on the south road,0,S
+"info: paramedic car responding, entering from the west",1,W
+Alert: light traffic from north,0,N
+Fire engine coming from east side with siren on,1,E
+info: pedestrians crossing at the north arm,0,N
+emergency! fire brigade vehicle heading to the junction from west,1,W
+Taxi waiting for passengers on the south road,0,S
+alert: please give way to the police van on the south lane,1,S
+Update - cyclist broke down on the north approach,0,N
+alert: paramedic car rushing to the junction from the west,1,W
+"update - fire station is near the north road, traffic normal",0,N
+report: please give way to the police van on the south lane,1,S
+slow moving garbage trucks on the south road,0,S
+info: fire truck approaching from the south,1,S
+"fire station is near the south road, traffic normal",0,S
+ambulance approaching from the north,1,N
+queue of scooters building on the north,0,N
+paramedic car rushing to the junction from the east,1,E
+report: light traffic from south,0,S
+emergency vehicle rushing to the junction from the west,1,W
+Alert: a few auto rickshaws waiting on the south side,0,S
+info: emergency! police van heading to the junction from west,1,W
+update - school bus waiting for passengers on the east road,0,E
+Medical response vehicle rushing to the junction from the west,1,W
+Info: queue of cars building on the east,0,E
+report: clear the south road for the ambulance,1,S
+delivery van parked near the east junction,0,E
+info: clear the south road for the police van,1,S
+Info: a few auto rickshaws waiting on the south side,0,S
+"fire engine responding, entering from the west",1,W
+Report: bike waiting for passengers on the south road,0,S
+Urgent: emergency vehicle arriving from the east,1,E
+info: road is clear on the north side,0,N
+Alert: clear the north road for the ambulance,1,N
+light traffic from south,0,S
+Please give way to the ambulance on the west lane,1,W
+report: heavy traffic on the north road,0,N
+report: emergency vehicle coming from south side with siren on,1,S
+slow moving trucks on the south road,0,S
+Alert: emergency! paramedic car heading to the junction from east,1,E
+update - slow moving cars on the west road,0,W
+Paramedic car coming from east side with siren on,1,E
+garbage truck stopped at the south lane,0,S
+Report: fire engine with flashing lights on the west approach,1,W
+slow moving scooters on the north road,0,N
+Report: police car rushing to the junction from the south,1,S
+cyclist stopped at the north lane,0,N
+info: ambulance approaching from the east,1,E
+Pedestrians crossing at the east arm,0,E
+fire brigade vehicle with flashing lights on the east approach,1,E
+Info: police officer directing traffic on the south road,0,S
+Clear the north road for the emergency vehicle,1,N
+Report: slow moving buss on the south road,0,S
+"info: siren heard, police car on the south road",1,S
+"info: fire station is near the east road, traffic normal",0,E
+"update - rescue van responding, entering from the south",1,S
+Pedestrians crossing at the north arm,0,N
+report: emergency! fire engine heading to the junction from south,1,S
+slow moving school buss on the north road,0,N
+Info: clear the east road for the medical response vehicle,1,E
+scooter parked near the south junction,0,S
+urgent: police car arriving from the west,1,W
+Alert: traffic moving smoothly from the west,0,W
+clear the north road for the fire engine,1,N
+"Report: fire station is near the north road, traffic normal",0,N
+info: ambulance with flashing lights on the east approach,1,E
+report: road is clear on the east side,0,E
+"report: fire brigade vehicle responding, entering from the west",1,W
+school bus parked near the north junction,0,N
+update - paramedic car coming from south side with siren on,1,S
+Light traffic from west,0,W
+info: clear the west road for the medical response vehicle,1,W
+Info: cyclist parked near the east junction,0,E
+Police car rushing to the junction from the east,1,E
+Alert: pedestrians crossing at the south arm,0,S
+Report: urgent: rescue van arriving from the north,1,N
+update - scooter waiting for passengers on the south road,0,S
+"update - siren heard, fire brigade vehicle on the east road",1,E
+report: slow moving scooters on the west road,0,W
+report: rescue van approaching from the east,1,E
+Info: slow moving bikes on the west road,0,W
+alert: fire brigade vehicle rushing to the junction from the west,1,W
+info: police officer directing traffic on the east road,0,E
+"info: siren heard, medical response vehicle on the east road",1,E
+Report: garbage truck waiting for passengers on the north road,0,N
+Fire truck with flashing lights on the south approach,1,S
+Police officer directing traffic on the east road,0,E
+update - urgent: rescue van arriving from the south,1,S
+a few school buss waiting on the north side,0,N
+"siren heard, ambulance on the south road",1,S
+a few tractors waiting on the south side,0,S
+update - paramedic car coming from south side with siren on,1,S
+report: slow moving garbage trucks on the north road,0,N
+"police car responding, entering from the south",1,S
+info: pedestrians crossing at the north arm,0,N
+"Siren heard, ambulance on the south road",1,S
+police officer directing traffic on the south road,0,S
+please give way to the fire truck on the west lane,1,W
+alert: light traffic from east,0,E
+fire truck approaching from the east,1,E
+"update - ambulance station on the east side, road clear",0,E
+Police car with flashing lights on the north approach,1,N
+alert: truck parked near the east junction,0,E
+Report: urgent: fire brigade vehicle arriving from the east,1,E
+heavy traffic on the east road,0,E
+info: please give way to the fire truck on the east lane,1,E
+"info: fire station is near the south road, traffic normal",0,S
+report: please give way to the police car on the south lane,1,S
+Pedestrians crossing at the north arm,0,N
+fire truck approaching from the north,1,N
+info: a few trucks waiting on the south side,0,S
+Report: fire brigade vehicle coming from north side with siren on,1,N
+Light traffic from south,0,S
+update - emergency! medical response vehicle heading to the junction from north,1,N
+"fire station is near the west road, traffic normal",0,W
+Alert: clear the north road for the fire engine,1,N
+alert: truck broke down on the west approach,0,W
+Alert: urgent: medical response vehicle arriving from the west,1,W
+"report: fire station is near the east road, traffic normal",0,E
+fire engine with flashing lights on the south approach,1,S
+update - a few trucks waiting on the west side,0,W
+report: police van approaching from the south,1,S
+road is clear on the east side,0,E
+report: clear the north road for the ambulance,1,N
+update - pedestrians crossing at the north arm,0,N
+update - fire brigade vehicle approaching from the north,1,N
+update - traffic moving smoothly from the south,0,S
+info: ambulance rushing to the junction from the west,1,W
+info: slow moving scooters on the north road,0,N
+"alert: ambulance responding, entering from the north",1,N
+"info: fire station is near the north road, traffic normal",0,N
+"report: rescue van responding, entering from the east",1,E
+a few school buss waiting on the north side,0,N
+update - urgent: medical response vehicle arriving from the east,1,E
+update - light traffic from west,0,W
+report: urgent: fire engine arriving from the north,1,N
+a few trucks waiting on the west side,0,W
+"info: siren heard, fire brigade vehicle on the north road",1,N
+Info: cyclist parked near the west junction,0,W
+please give way to the fire brigade vehicle on the north lane,1,N
+report: heavy traffic on the east road,0,E
+"fire brigade vehicle responding, entering from the west",1,W
+"fire station is near the east road, traffic normal",0,E
+clear the east road for the police van,1,E
+info: bike parked near the west junction,0,W
+Urgent: fire truck arriving from the south,1,S
+Update - light traffic from north,0,N
+info: medical response vehicle with flashing lights on the east approach,1,E
+report: queue of auto rickshaws building on the south,0,S
+emergency! fire truck heading to the junction from west,1,W
+report: car parked near the south junction,0,S
+"Info: fire engine responding, entering from the north",1,N
+info: slow moving tractors on the west road,0,W
+alert: medical response vehicle rushing to the junction from the north,1,N
+"Ambulance station on the north side, road clear",0,N
+"Report: siren heard, emergency vehicle on the east road",1,E
+"ambulance station on the south side, road clear",0,S
+"Siren heard, rescue van on the south road",1,S
+"ambulance station on the north side, road clear",0,N
+report: please give way to the ambulance on the south lane,1,S
+alert: heavy traffic on the east road,0,E
+info: clear the west road for the fire truck,1,W
+Taxi waiting for passengers on the west road,0,W
+info: fire brigade vehicle approaching from the west,1,W
+Alert: truck stopped at the west lane,0,W
+alert: please give way to the police car on the north lane,1,N
+slow moving bikes on the west road,0,W
+clear the north road for the police van,1,N
+Info: a few delivery vans waiting on the east side,0,E
+Fire brigade vehicle rushing to the junction from the south,1,S
+"report: fire station is near the east road, traffic normal",0,E
+update - rescue van rushing to the junction from the east,1,E
+update - light traffic from north,0,N
+info: medical response vehicle rushing to the junction from the south,1,S
+taxi parked near the south junction,0,S
+Update - medical response vehicle coming from east side with siren on,1,E
+school bus stopped at the north lane,0,N
+clear the south road for the emergency vehicle,1,S
+alert: queue of buss building on the north,0,N
+"report: fire brigade vehicle responding, entering from the north",1,N
+info: delivery van waiting for passengers on the north road,0,N
+"info: siren heard, fire brigade vehicle on the west road",1,W
+Slow moving tractors on the north road,0,N
+"update - medical response vehicle responding, entering from the north",1,N
+info: queue of scooters building on the east,0,E
+alert: urgent: medical response vehicle arriving from the north,1,N
+Update - taxi stopped at the west lane,0,W
+Paramedic car rushing to the junction from the east,1,E
+garbage truck waiting for passengers on the south road,0,S
+urgent: rescue van arriving from the north,1,N
+car parked near the west junction,0,W
+"siren heard, fire truck on the north road",1,N
+update - police officer directing traffic on the south road,0,S
+emergency vehicle coming from east side with siren on,1,E
+"fire station is near the west road, traffic normal",0,W
+update - please give way to the police car on the east lane,1,E
+Info: police officer directing traffic on the north road,0,N
+"Report: siren heard, fire engine on the south road",1,S
+report: light traffic from north,0,N
+"siren heard, rescue van on the north road",1,N
+Update - traffic moving smoothly from the south,0,S
+update - fire truck with flashing lights on the west approach,1,W
+report: a few scooters waiting on the south side,0,S
+alert: emergency vehicle coming from north side with siren on,1,N
+Alert: bike parked near the east junction,0,E
+report: rescue van coming from north side with siren on,1,N
+info: light traffic from west,0,W
+Please give way to the medical response vehicle on the west lane,1,W
+queue of delivery vans building on the north,0,N
+"update - siren heard, fire truck on the south road",1,S
+cyclist broke down on the south approach,0,S
+fire engine approaching from the west,1,W
+"report: fire station is near the south road, traffic normal",0,S
+Report: emergency! fire truck heading to the junction from north,1,N
+traffic moving smoothly from the west,0,W
+info: police car rushing to the junction from the north,1,N
+report: auto rickshaw broke down on the west approach,0,W
+clear the west road for the fire truck,1,W
+alert: pedestrians crossing at the east arm,0,E
+"info: siren heard, ambulance on the north road",1,N
+Report: police officer directing traffic on the west road,0,W
+emergency vehicle with flashing lights on the north approach,1,N
+report: heavy traffic on the north road,0,N
+report: fire brigade vehicle approaching from the north,1,N
+car parked near the north junction,0,N
+ambulance coming from north side with siren on,1,N
+Info: police officer directing traffic on the west road,0,W
+please give way to the ambulance on the east lane,1,E
+Alert: slow moving school buss on the west road,0,W
+info: police car approaching from the north,1,N
+Report: police officer directing traffic on the south road,0,S
+please give way to the fire engine on the north lane,1,N
+info: traffic moving smoothly from the south,0,S
+info: please give way to the rescue van on the east lane,1,E
+queue of taxis building on the east,0,E
+"Siren heard, emergency vehicle on the east road",1,E
+"Update - ambulance station on the west side, road clear",0,W
+Report: emergency vehicle coming from east side with siren on,1,E
+"report: fire station is near the east road, traffic normal",0,E
+"alert: police van responding, entering from the north",1,N
+light traffic from south,0,S
+urgent: emergency vehicle arriving from the north,1,N
+Report: bike parked near the north junction,0,N
+Police car with flashing lights on the north approach,1,N
+"Update - ambulance station on the north side, road clear",0,N
+Emergency vehicle rushing to the junction from the south,1,S
+police officer directing traffic on the south road,0,S
+"Siren heard, medical response vehicle on the north road",1,N
+update - road is clear on the north side,0,N
+"siren heard, rescue van on the east road",1,E
+update - garbage truck parked near the north junction,0,N
+emergency vehicle approaching from the west,1,W
+taxi broke down on the east approach,0,E
+clear the east road for the rescue van,1,E
+"info: fire station is near the north road, traffic normal",0,N
+report: clear the north road for the fire brigade vehicle,1,N
+"report: fire station is near the east road, traffic normal",0,E
+urgent: police car arriving from the south,1,S
+truck stopped at the east lane,0,E
+info: fire truck coming from west side with siren on,1,W
+slow moving school buss on the north road,0,N
+Info: clear the west road for the police van,1,W
+road is clear on the south side,0,S
+report: emergency! fire engine heading to the junction from east,1,E
+slow moving buss on the south road,0,S
+Alert: clear the east road for the emergency vehicle,1,E
+Slow moving cyclists on the south road,0,S
+Please give way to the rescue van on the west lane,1,W
+A few trucks waiting on the west side,0,W
+Clear the east road for the emergency vehicle,1,E
+"fire station is near the south road, traffic normal",0,S
+Report: clear the north road for the fire engine,1,N
+"Alert: ambulance station on the west side, road clear",0,W
+alert: emergency! paramedic car heading to the junction from west,1,W
+slow moving cars on the north road,0,N
+urgent: paramedic car arriving from the north,1,N
+a few tractors waiting on the west side,0,W
+"fire brigade vehicle responding, entering from the south",1,S
+pedestrians crossing at the north arm,0,N
+"Siren heard, medical response vehicle on the west road",1,W
+"report: ambulance station on the north side, road clear",0,N
+medical response vehicle rushing to the junction from the west,1,W
+update - police officer directing traffic on the north road,0,N
+Report: emergency! medical response vehicle heading to the junction from north,1,N
+police officer directing traffic on the east road,0,E
+medical response vehicle with flashing lights on the south approach,1,S
+queue of scooters building on the north,0,N
+Info: urgent: fire engine arriving from the south,1,S
+road is clear on the east side,0,E
+police car with flashing lights on the south approach,1,S
+"fire station is near the south road, traffic normal",0,S
+Please give way to the medical response vehicle on the west lane,1,W
+info: police officer directing traffic on the south road,0,S
+Police van with flashing lights on the south approach,1,S
+slow moving trucks on the west road,0,W
+update - police car with flashing lights on the west approach,1,W
+"alert: ambulance station on the east side, road clear",0,E
+Clear the west road for the fire truck,1,W
+a few trucks waiting on the south side,0,S
+"update - siren heard, police car on the east road",1,E
+traffic moving smoothly from the west,0,W
+Report: urgent: paramedic car arriving from the east,1,E
+Update - scooter broke down on the east approach,0,E
+emergency! police van heading to the junction from south,1,S
+traffic moving smoothly from the east,0,E
+Alert: clear the east road for the fire brigade vehicle,1,E
+tractor broke down on the west approach,0,W
+alert: fire brigade vehicle rushing to the junction from the east,1,E
+car broke down on the west approach,0,W
+clear the west road for the ambulance,1,W
+"ambulance station on the west side, road clear",0,W
+report: rescue van rushing to the junction from the south,1,S
+alert: a few auto rickshaws waiting on the west side,0,W
+report: please give way to the ambulance on the west lane,1,W
+update - slow moving cars on the north road,0,N
+urgent: ambulance arriving from the west,1,W
+pedestrians crossing at the east arm,0,E
+Paramedic car coming from west side with siren on,1,W
+alert: heavy traffic on the south road,0,S
+please give way to the rescue van on the east lane,1,E
+delivery van parked near the west junction,0,W
+fire engine rushing to the junction from the east,1,E
+garbage truck broke down on the east approach,0,E
+update - clear the south road for the police car,1,S
+a few tractors waiting on the east side,0,E
+report: fire engine with flashing lights on the east approach,1,E
+"ambulance station on the north side, road clear",0,N
+urgent: ambulance arriving from the south,1,S
+report: bike parked near the west junction,0,W
+update - please give way to the emergency vehicle on the east lane,1,E
+"ambulance station on the north side, road clear",0,N
+info: paramedic car coming from south side with siren on,1,S
+report: pedestrians crossing at the west arm,0,W
+Alert: please give way to the fire engine on the south lane,1,S
+Bus stopped at the north lane,0,N
+alert: please give way to the emergency vehicle on the east lane,1,E
+"fire station is near the south road, traffic normal",0,S
+update - police car approaching from the west,1,W
+report: road is clear on the north side,0,N
+info: fire truck coming from east side with siren on,1,E
+Alert: queue of bikes building on the west,0,W
+"Update - siren heard, rescue van on the west road",1,W
+police officer directing traffic on the west road,0,W
+Report: clear the north road for the emergency vehicle,1,N
+Report: heavy traffic on the south road,0,S
+Paramedic car rushing to the junction from the west,1,W
+update - traffic moving smoothly from the north,0,N
+emergency! ambulance heading to the junction from east,1,E
+report: police officer directing traffic on the south road,0,S
+alert: medical response vehicle with flashing lights on the north approach,1,N
+alert: pedestrians crossing at the north arm,0,N
+update - emergency vehicle approaching from the south,1,S
+"update - fire station is near the south road, traffic normal",0,S
+"info: fire engine responding, entering from the north",1,N
+slow moving delivery vans on the east road,0,E
+please give way to the ambulance on the south lane,1,S
+report: light traffic from west,0,W
+Report: fire brigade vehicle with flashing lights on the south approach,1,S
+heavy traffic on the west road,0,W
+"siren heard, fire truck on the north road",1,N
+info: traffic moving smoothly from the north,0,N
+"Siren heard, fire brigade vehicle on the north road",1,N
+alert: queue of trucks building on the south,0,S
+Update - police car coming from north side with siren on,1,N
+pedestrians crossing at the north arm,0,N
+update - medical response vehicle rushing to the junction from the east,1,E
+scooter parked near the east junction,0,E
+Info: clear the east road for the police van,1,E
+Alert: auto rickshaw stopped at the west lane,0,W
+"report: fire brigade vehicle responding, entering from the east",1,E
+Pedestrians crossing at the east arm,0,E
+Ambulance with flashing lights on the north approach,1,N
+A few scooters waiting on the south side,0,S
+alert: fire brigade vehicle with flashing lights on the west approach,1,W
+scooter waiting for passengers on the south road,0,S
+update - emergency vehicle with flashing lights on the west approach,1,W
+"update - fire station is near the north road, traffic normal",0,N
+Update - urgent: medical response vehicle arriving from the west,1,W
+info: heavy traffic on the east road,0,E
+Info: please give way to the police van on the south lane,1,S
+Slow moving garbage trucks on the west road,0,W
+update - clear the east road for the ambulance,1,E
+info: a few trucks waiting on the north side,0,N
+please give way to the fire brigade vehicle on the north lane,1,N
+Report: delivery van broke down on the east approach,0,E
+please give way to the paramedic car on the north lane,1,N
+"Fire station is near the south road, traffic normal",0,S
+Police van with flashing lights on the south approach,1,S
+Alert: traffic moving smoothly from the north,0,N
+Info: fire truck approaching from the south,1,S
+"Alert: ambulance station on the west side, road clear",0,W
+Update - urgent: rescue van arriving from the north,1,N
+report: truck broke down on the east approach,0,E
+report: emergency vehicle coming from west side with siren on,1,W
+info: road is clear on the north side,0,N
+"alert: fire engine responding, entering from the east",1,E
+Update - taxi waiting for passengers on the south road,0,S
+update - clear the east road for the police car,1,E
+update - police officer directing traffic on the north road,0,N
+Paramedic car approaching from the west,1,W
+info: heavy traffic on the east road,0,E
+info: paramedic car coming from west side with siren on,1,W
+"update - fire station is near the west road, traffic normal",0,W
+medical response vehicle approaching from the east,1,E
+update - bike broke down on the east approach,0,E
+Rescue van approaching from the south,1,S
+heavy traffic on the north road,0,N
+"siren heard, fire truck on the north road",1,N
+bus waiting for passengers on the south road,0,S
+"rescue van responding, entering from the east",1,E
+info: slow moving cyclists on the south road,0,S
+info: paramedic car approaching from the west,1,W
+tractor waiting for passengers on the west road,0,W
+urgent: emergency vehicle arriving from the north,1,N
+Report: road is clear on the east side,0,E
+Update - rescue van rushing to the junction from the north,1,N
+cyclist stopped at the south lane,0,S
+urgent: ambulance arriving from the south,1,S
+"ambulance station on the west side, road clear",0,W
+update - fire brigade vehicle rushing to the junction from the south,1,S
+Queue of delivery vans building on the north,0,N
+clear the north road for the rescue van,1,N
+light traffic from south,0,S
+Report: fire brigade vehicle rushing to the junction from the south,1,S
+Alert: road is clear on the north side,0,N
+alert: emergency vehicle rushing to the junction from the east,1,E
+alert: traffic moving smoothly from the west,0,W
+report: urgent: paramedic car arriving from the west,1,W
+update - truck waiting for passengers on the north road,0,N
+ambulance approaching from the north,1,N
+"report: ambulance station on the east side, road clear",0,E
+please give way to the fire truck on the south lane,1,S
+car broke down on the west approach,0,W
+Report: clear the west road for the rescue van,1,W
+report: traffic moving smoothly from the east,0,E
+"Alert: police car responding, entering from the east",1,E
+report: road is clear on the north side,0,N
+Report: emergency! fire engine heading to the junction from west,1,W
+info: slow moving delivery vans on the north road,0,N
+Update - clear the north road for the police van,1,N
+Update - heavy traffic on the south road,0,S
+medical response vehicle coming from east side with siren on,1,E
+Info: auto rickshaw waiting for passengers on the west road,0,W
+police car approaching from the north,1,N
+slow moving auto rickshaws on the east road,0,E
+police van with flashing lights on the north approach,1,N
+traffic moving smoothly from the north,0,N
+urgent: paramedic car arriving from the east,1,E
+pedestrians crossing at the east arm,0,E
+"report: siren heard, rescue van on the east road",1,E
+info: pedestrians crossing at the west arm,0,W
+Info: clear the east road for the fire truck,1,E
+school bus stopped at the east lane,0,E
+emergency! police van heading to the junction from south,1,S
+info: delivery van broke down on the east approach,0,E
+fire brigade vehicle with flashing lights on the east approach,1,E
+report: traffic moving smoothly from the south,0,S
+report: medical response vehicle with flashing lights on the west approach,1,W
+update - cyclist parked near the north junction,0,N
+"report: ambulance responding, entering from the west",1,W
+Update - heavy traffic on the east road,0,E
+ambulance coming from east side with siren on,1,E
+info: bike waiting for passengers on the north road,0,N
+Info: emergency vehicle with flashing lights on the west approach,1,W
+report: cyclist stopped at the east lane,0,E
+update - clear the west road for the medical response vehicle,1,W
+"fire station is near the east road, traffic normal",0,E
+Info: emergency! rescue van heading to the junction from south,1,S
+alert: queue of trucks building on the south,0,S
+"Info: emergency vehicle responding, entering from the west",1,W
+Car broke down on the south approach,0,S
+info: fire engine rushing to the junction from the south,1,S
+alert: slow moving auto rickshaws on the east road,0,E
+"info: ambulance responding, entering from the east",1,E
+info: queue of delivery vans building on the east,0,E
+emergency! medical response vehicle heading to the junction from west,1,W
+Bike waiting for passengers on the west road,0,W
+info: rescue van with flashing lights on the west approach,1,W
+Info: a few buss waiting on the south side,0,S
+Emergency! paramedic car heading to the junction from east,1,E
+Report: queue of garbage trucks building on the east,0,E
+"Update - siren heard, police car on the east road",1,E
+police officer directing traffic on the south road,0,S
+"Emergency vehicle responding, entering from the south",1,S
+"alert: ambulance station on the west side, road clear",0,W
+"info: emergency vehicle responding, entering from the south",1,S
+traffic moving smoothly from the north,0,N
+urgent: ambulance arriving from the south,1,S
+road is clear on the south side,0,S
+police car approaching from the west,1,W
+Road is clear on the south side,0,S
+Info: clear the north road for the rescue van,1,N
+"update - ambulance station on the north side, road clear",0,N
+Update - please give way to the emergency vehicle on the east lane,1,E
+report: cyclist stopped at the east lane,0,E
+alert: police van coming from east side with siren on,1,E
+"alert: fire station is near the west road, traffic normal",0,W
+alert: clear the west road for the police car,1,W
+auto rickshaw stopped at the west lane,0,W
+report: please give way to the fire engine on the east lane,1,E
+report: garbage truck broke down on the north approach,0,N
+info: rescue van coming from west side with siren on,1,W
+update - traffic moving smoothly from the west,0,W
+ambulance approaching from the east,1,E
+alert: light traffic from east,0,E
+"info: paramedic car responding, entering from the west",1,W
+Alert: traffic moving smoothly from the east,0,E
+"ambulance responding, entering from the north",1,N
+Traffic moving smoothly from the north,0,N
+update - clear the east road for the fire brigade vehicle,1,E
+slow moving cyclists on the north road,0,N
+Paramedic car coming from west side with siren on,1,W
+Alert: bike parked near the north junction,0,N
+Emergency vehicle coming from east side with siren on,1,E
+Info: traffic moving smoothly from the west,0,W
+Report: fire truck coming from east side with siren on,1,E
+"alert: ambulance station on the west side, road clear",0,W
+fire truck approaching from the east,1,E
+"Update - ambulance station on the east side, road clear",0,E
+"siren heard, police van on the south road",1,S
+Alert: car waiting for passengers on the west road,0,W
+rescue van with flashing lights on the south approach,1,S
+report: heavy traffic on the south road,0,S
+Police car approaching from the north,1,N
+"ambulance station on the east side, road clear",0,E
+alert: medical response vehicle rushing to the junction from the west,1,W
+alert: light traffic from west,0,W
+clear the east road for the fire engine,1,E
+report: queue of tractors building on the north,0,N
+"Siren heard, police van on the east road",1,E
+"ambulance station on the south side, road clear",0,S
+Ambulance coming from north side with siren on,1,N
+Heavy traffic on the south road,0,S
+urgent: fire engine arriving from the north,1,N
+"update - fire station is near the south road, traffic normal",0,S
+report: please give way to the rescue van on the east lane,1,E
+Update - bus stopped at the north lane,0,N
+Rescue van approaching from the east,1,E
+report: bike parked near the north junction,0,N
+update - rescue van rushing to the junction from the east,1,E
+delivery van parked near the west junction,0,W
+Report: fire brigade vehicle coming from west side with siren on,1,W
+"alert: fire station is near the south road, traffic normal",0,S
+Alert: paramedic car approaching from the east,1,E
+Alert: slow moving trucks on the west road,0,W
+info: ambulance coming from west side with siren on,1,W
+road is clear on the west side,0,W
+rescue van with flashing lights on the south approach,1,S
+a few school buss waiting on the north side,0,N
+info: please give way to the medical response vehicle on the south lane,1,S
+road is clear on the east side,0,E
+update - emergency! rescue van heading to the junction from west,1,W
+"Update - fire station is near the south road, traffic normal",0,S
+alert: fire engine rushing to the junction from the east,1,E
+alert: school bus parked near the west junction,0,W
+info: police van with flashing lights on the south approach,1,S
+update - truck broke down on the north approach,0,N
+alert: rescue van approaching from the east,1,E
+info: road is clear on the north side,0,N
+alert: clear the west road for the rescue van,1,W
+Slow moving cars on the east road,0,E
+fire brigade vehicle coming from west side with siren on,1,W
+slow moving garbage trucks on the south road,0,S
+clear the south road for the fire truck,1,S
+traffic moving smoothly from the south,0,S
+Urgent: rescue van arriving from the west,1,W
+scooter broke down on the south approach,0,S
+Ambulance rushing to the junction from the east,1,E
+traffic moving smoothly from the south,0,S
+police van approaching from the west,1,W
+Light traffic from east,0,E
+report: emergency! police van heading to the junction from west,1,W
+Pedestrians crossing at the south arm,0,S
+"Siren heard, fire brigade vehicle on the north road",1,N
+"fire station is near the south road, traffic normal",0,S
+Police car with flashing lights on the west approach,1,W
+"Ambulance station on the south side, road clear",0,S
+report: fire brigade vehicle rushing to the junction from the north,1,N
+info: traffic moving smoothly from the north,0,N
+"siren heard, medical response vehicle on the east road",1,E
+Info: heavy traffic on the south road,0,S
+alert: emergency! police van heading to the junction from south,1,S
+info: scooter waiting for passengers on the south road,0,S
+"Police van responding, entering from the north",1,N
+"report: ambulance station on the west side, road clear",0,W
+report: ambulance coming from west side with siren on,1,W
+light traffic from west,0,W
+alert: emergency! fire truck heading to the junction from west,1,W
+info: tractor waiting for passengers on the south road,0,S
+emergency! medical response vehicle heading to the junction from west,1,W
+a few buss waiting on the south side,0,S
+medical response vehicle with flashing lights on the east approach,1,E
+"fire station is near the west road, traffic normal",0,W
+"info: siren heard, fire brigade vehicle on the east road",1,E
+Garbage truck stopped at the south lane,0,S
+fire engine with flashing lights on the west approach,1,W
+a few garbage trucks waiting on the west side,0,W
+police van coming from north side with siren on,1,N
+pedestrians crossing at the east arm,0,E
+Update - fire brigade vehicle rushing to the junction from the north,1,N
+Report: queue of taxis building on the south,0,S
+emergency! police car heading to the junction from north,1,N
+Police officer directing traffic on the east road,0,E
+"Siren heard, police van on the west road",1,W
+"report: fire station is near the north road, traffic normal",0,N
+info: police van with flashing lights on the east approach,1,E
+info: road is clear on the west side,0,W
+alert: police car with flashing lights on the west approach,1,W
+school bus parked near the west junction,0,W
+Police van rushing to the junction from the east,1,E
+heavy traffic on the north road,0,N
+please give way to the ambulance on the south lane,1,S
+Road is clear on the west side,0,W
+urgent: rescue van arriving from the east,1,E
+"Ambulance station on the north side, road clear",0,N
+medical response vehicle approaching from the north,1,N
+Report: scooter waiting for passengers on the south road,0,S
+update - please give way to the paramedic car on the east lane,1,E
+Info: road is clear on the west side,0,W
+"medical response vehicle responding, entering from the west",1,W
+info: cyclist stopped at the north lane,0,N
+"update - fire engine responding, entering from the south",1,S
+report: traffic moving smoothly from the south,0,S
+report: urgent: fire brigade vehicle arriving from the south,1,S
+Delivery van waiting for passengers on the east road,0,E
+please give way to the ambulance on the west lane,1,W
+alert: scooter broke down on the south approach,0,S
+"Paramedic car responding, entering from the south",1,S
+Info: bike waiting for passengers on the north road,0,N
+urgent: fire truck arriving from the south,1,S
+Report: heavy traffic on the east road,0,E
+Alert: fire engine approaching from the north,1,N
+info: garbage truck stopped at the west lane,0,W
+info: police car coming from south side with siren on,1,S
+police officer directing traffic on the west road,0,W
+please give way to the medical response vehicle on the east lane,1,E
+light traffic from south,0,S
+report: police car with flashing lights on the north approach,1,N
+info: pedestrians crossing at the west arm,0,W
+Info: paramedic car approaching from the west,1,W
+Queue of cyclists building on the east,0,E
+Paramedic car coming from east side with siren on,1,E
+Road is clear on the east side,0,E
+"report: siren heard, police car on the east road",1,E
+alert: slow moving school buss on the south road,0,S
+Fire brigade vehicle rushing to the junction from the south,1,S
+report: truck waiting for passengers on the east road,0,E
+info: police van with flashing lights on the east approach,1,E
+car stopped at the east lane,0,E
+info: police car rushing to the junction from the north,1,N
+update - school bus waiting for passengers on the north road,0,N
+emergency! fire brigade vehicle heading to the junction from south,1,S
+"report: fire station is near the east road, traffic normal",0,E
+rescue van approaching from the east,1,E
+"alert: fire station is near the north road, traffic normal",0,N
+info: emergency! ambulance heading to the junction from east,1,E
+delivery van parked near the north junction,0,N
+Report: emergency! ambulance heading to the junction from south,1,S
+cyclist waiting for passengers on the east road,0,E
+update - police car coming from north side with siren on,1,N
+Info: a few tractors waiting on the north side,0,N
+clear the north road for the police car,1,N
+queue of trucks building on the west,0,W
+Info: emergency! medical response vehicle heading to the junction from north,1,N
+heavy traffic on the east road,0,E
+info: medical response vehicle coming from east side with siren on,1,E
+Car stopped at the west lane,0,W
+Emergency! rescue van heading to the junction from north,1,N
+slow moving bikes on the west road,0,W
+alert: please give way to the paramedic car on the west lane,1,W
+alert: traffic moving smoothly from the south,0,S
+police van approaching from the south,1,S
+road is clear on the north side,0,N
+"info: siren heard, police car on the south road",1,S
+Update - queue of cyclists building on the east,0,E
+Emergency! medical response vehicle heading to the junction from south,1,S
+Alert: bus waiting for passengers on the east road,0,E
+report: medical response vehicle rushing to the junction from the north,1,N
+truck stopped at the north lane,0,N
+Info: police van approaching from the north,1,N
+bike broke down on the north approach,0,N
+police van with flashing lights on the north approach,1,N
+slow moving auto rickshaws on the west road,0,W
+Emergency! police car heading to the junction from south,1,S
+"update - fire station is near the south road, traffic normal",0,S
+fire brigade vehicle rushing to the junction from the west,1,W
+info: police officer directing traffic on the north road,0,N
+update - police van with flashing lights on the east approach,1,E
+auto rickshaw waiting for passengers on the north road,0,N
+alert: please give way to the emergency vehicle on the south lane,1,S
+info: garbage truck waiting for passengers on the east road,0,E
+paramedic car approaching from the south,1,S
+Pedestrians crossing at the east arm,0,E
+report: clear the west road for the paramedic car,1,W
+Report: traffic moving smoothly from the south,0,S
+please give way to the fire truck on the east lane,1,E
+"Info: fire station is near the south road, traffic normal",0,S
+Please give way to the fire truck on the west lane,1,W
+Update - auto rickshaw parked near the north junction,0,N
+"Report: siren heard, emergency vehicle on the north road",1,N
+Road is clear on the east side,0,E
+"update - emergency vehicle responding, entering from the north",1,N
+"fire station is near the south road, traffic normal",0,S
+"fire brigade vehicle responding, entering from the north",1,N
+Report: school bus parked near the west junction,0,W
+Info: fire truck with flashing lights on the east approach,1,E
+info: a few auto rickshaws waiting on the south side,0,S
+Fire truck coming from west side with siren on,1,W
+light traffic from east,0,E
+Update - police car rushing to the junction from the east,1,E
+alert: light traffic from north,0,N
+update - urgent: fire truck arriving from the west,1,W
+Alert: pedestrians crossing at the north arm,0,N
+alert: paramedic car approaching from the east,1,E
+alert: police officer directing traffic on the west road,0,W
+"report: police car responding, entering from the south",1,S
+Update - police officer directing traffic on the south road,0,S
+urgent: medical response vehicle arriving from the north,1,N
+alert: school bus parked near the west junction,0,W
+ambulance rushing to the junction from the west,1,W
+info: police officer directing traffic on the north road,0,N
+alert: rescue van with flashing lights on the west approach,1,W
+light traffic from north,0,N
+update - clear the south road for the paramedic car,1,S
+slow moving school buss on the east road,0,E
+report: emergency vehicle rushing to the junction from the north,1,N
+info: pedestrians crossing at the south arm,0,S
+emergency vehicle rushing to the junction from the south,1,S
+light traffic from north,0,N
+medical response vehicle rushing to the junction from the east,1,E
+update - queue of taxis building on the east,0,E
+"report: siren heard, medical response vehicle on the west road",1,W
+alert: traffic moving smoothly from the south,0,S
+urgent: fire engine arriving from the north,1,N
+report: road is clear on the south side,0,S
+Rescue van approaching from the west,1,W
+traffic moving smoothly from the south,0,S
+alert: rescue van coming from west side with siren on,1,W
+update - queue of scooters building on the east,0,E
+"info: paramedic car responding, entering from the east",1,E
+road is clear on the north side,0,N
+medical response vehicle with flashing lights on the south approach,1,S
+Report: delivery van broke down on the east approach,0,E
+"alert: siren heard, fire truck on the east road",1,E
+Update - cyclist stopped at the south lane,0,S
+update - urgent: police car arriving from the west,1,W
+Update - heavy traffic on the east road,0,E
+medical response vehicle approaching from the north,1,N
+info: car broke down on the south approach,0,S
+update - emergency! rescue van heading to the junction from west,1,W
+road is clear on the west side,0,W
+Police car coming from north side with siren on,1,N
+Info: traffic moving smoothly from the south,0,S
+Update - urgent: police car arriving from the west,1,W
+heavy traffic on the south road,0,S
+"info: siren heard, emergency vehicle on the north road",1,N
+report: school bus parked near the north junction,0,N
+emergency! medical response vehicle heading to the junction from west,1,W
+light traffic from east,0,E
+"alert: fire brigade vehicle responding, entering from the east",1,E
+"update - fire station is near the south road, traffic normal",0,S
+alert: emergency! fire truck heading to the junction from east,1,E
+alert: light traffic from west,0,W
+urgent: police van arriving from the west,1,W
+update - police officer directing traffic on the north road,0,N
+"update - police car responding, entering from the north",1,N
+update - police officer directing traffic on the south road,0,S
+fire engine approaching from the south,1,S
+"info: ambulance station on the south side, road clear",0,S
+"info: siren heard, emergency vehicle on the south road",1,S
+report: pedestrians crossing at the east arm,0,E
+report: fire brigade vehicle with flashing lights on the west approach,1,W
+Alert: bike broke down on the north approach,0,N
+update - emergency! emergency vehicle heading to the junction from north,1,N
+Update - a few taxis waiting on the west side,0,W
+Emergency vehicle with flashing lights on the west approach,1,W
+info: slow moving school buss on the east road,0,E
+report: rescue van rushing to the junction from the west,1,W
+Alert: police officer directing traffic on the south road,0,S
+alert: emergency! ambulance heading to the junction from east,1,E
+Auto rickshaw parked near the west junction,0,W
+"Paramedic car responding, entering from the east",1,E
+"Fire station is near the west road, traffic normal",0,W
+"medical response vehicle responding, entering from the south",1,S
+info: truck parked near the west junction,0,W
+clear the south road for the rescue van,1,S
+report: bus waiting for passengers on the west road,0,W
+alert: urgent: medical response vehicle arriving from the north,1,N
+update - queue of trucks building on the south,0,S
+Info: emergency! police car heading to the junction from west,1,W
+info: bike waiting for passengers on the east road,0,E
+alert: rescue van approaching from the east,1,E
+report: tractor stopped at the west lane,0,W
+medical response vehicle rushing to the junction from the north,1,N
+"report: ambulance station on the west side, road clear",0,W
+Emergency! police van heading to the junction from west,1,W
+update - pedestrians crossing at the south arm,0,S
+update - clear the west road for the emergency vehicle,1,W
+Report: cyclist parked near the south junction,0,S
+Report: fire truck rushing to the junction from the east,1,E
+update - auto rickshaw stopped at the north lane,0,N
+please give way to the rescue van on the north lane,1,N
+Traffic moving smoothly from the west,0,W
+info: emergency vehicle approaching from the south,1,S
+Report: a few taxis waiting on the east side,0,E
+"Police van responding, entering from the west",1,W
+slow moving taxis on the north road,0,N
+info: please give way to the fire brigade vehicle on the east lane,1,E
+Police officer directing traffic on the west road,0,W
+Medical response vehicle approaching from the north,1,N
+info: heavy traffic on the south road,0,S
+"ambulance responding, entering from the north",1,N
+info: a few trucks waiting on the east side,0,E
+Emergency vehicle with flashing lights on the west approach,1,W
+Alert: slow moving buss on the east road,0,E
+update - emergency! paramedic car heading to the junction from east,1,E
+pedestrians crossing at the west arm,0,W
+report: paramedic car rushing to the junction from the south,1,S
+Info: traffic moving smoothly from the north,0,N
+Info: please give way to the ambulance on the south lane,1,S
+a few trucks waiting on the east side,0,E
+clear the north road for the paramedic car,1,N
+Info: a few scooters waiting on the south side,0,S
+report: clear the north road for the medical response vehicle,1,N
+auto rickshaw broke down on the west approach,0,W
+update - emergency! fire truck heading to the junction from east,1,E
+report: slow moving cars on the west road,0,W
+"fire engine responding, entering from the west",1,W
+update - light traffic from west,0,W
+"info: police car responding, entering from the north",1,N
+Update - light traffic from north,0,N
+update - urgent: police van arriving from the west,1,W
+info: heavy traffic on the north road,0,N
+"info: siren heard, ambulance on the north road",1,N
+light traffic from east,0,E
+update - urgent: fire engine arriving from the north,1,N
+light traffic from north,0,N
+info: urgent: fire brigade vehicle arriving from the north,1,N
+cyclist waiting for passengers on the west road,0,W
+info: ambulance rushing to the junction from the west,1,W
+Truck broke down on the east approach,0,E
+Info: clear the north road for the fire brigade vehicle,1,N
+update - tractor stopped at the west lane,0,W
+report: fire engine rushing to the junction from the west,1,W
+"info: ambulance station on the north side, road clear",0,N
+info: clear the north road for the ambulance,1,N
+update - tractor waiting for passengers on the south road,0,S
+update - clear the west road for the medical response vehicle,1,W
+"ambulance station on the north side, road clear",0,N
+Report: fire brigade vehicle rushing to the junction from the south,1,S
+heavy traffic on the east road,0,E
+info: please give way to the paramedic car on the east lane,1,E
+alert: heavy traffic on the west road,0,W
+rescue van approaching from the north,1,N
+Update - pedestrians crossing at the east arm,0,E
+"info: police van responding, entering from the west",1,W
+info: cyclist parked near the east junction,0,E
+police van rushing to the junction from the west,1,W
+Report: queue of garbage trucks building on the east,0,E
+Info: please give way to the fire engine on the north lane,1,N
+Info: light traffic from south,0,S
+Alert: please give way to the rescue van on the north lane,1,N
+queue of trucks building on the south,0,S
+emergency! paramedic car heading to the junction from west,1,W
+taxi parked near the south junction,0,S
+"police van responding, entering from the south",1,S
+slow moving garbage trucks on the north road,0,N
+"info: medical response vehicle responding, entering from the south",1,S
+Queue of school buss building on the south,0,S
+info: fire engine coming from east side with siren on,1,E
+update - delivery van parked near the south junction,0,S
+Update - ambulance rushing to the junction from the east,1,E
+pedestrians crossing at the east arm,0,E
+alert: emergency! fire truck heading to the junction from east,1,E
+road is clear on the east side,0,E
+report: fire truck with flashing lights on the north approach,1,N
+traffic moving smoothly from the east,0,E
+alert: emergency! paramedic car heading to the junction from east,1,E
+Queue of cars building on the west,0,W
+info: emergency! fire truck heading to the junction from east,1,E
+queue of cars building on the north,0,N
+Emergency vehicle coming from south side with siren on,1,S
+info: pedestrians crossing at the north arm,0,N
+ambulance rushing to the junction from the south,1,S
+Info: traffic moving smoothly from the west,0,W
+info: ambulance approaching from the south,1,S
+Report: slow moving taxis on the west road,0,W
+"Siren heard, paramedic car on the north road",1,N
+Report: heavy traffic on the east road,0,E
+"siren heard, medical response vehicle on the north road",1,N
+alert: traffic moving smoothly from the north,0,N
+"info: medical response vehicle responding, entering from the west",1,W
+alert: a few bikes waiting on the east side,0,E
+"Alert: siren heard, police van on the west road",1,W
+info: heavy traffic on the south road,0,S
+emergency! ambulance heading to the junction from east,1,E
+"Report: ambulance station on the south side, road clear",0,S
+Emergency! medical response vehicle heading to the junction from south,1,S
+update - light traffic from south,0,S
+paramedic car rushing to the junction from the south,1,S
+update - road is clear on the north side,0,N
+clear the north road for the rescue van,1,N
+report: delivery van broke down on the west approach,0,W
+fire truck rushing to the junction from the west,1,W
+Info: police officer directing traffic on the west road,0,W
+alert: paramedic car with flashing lights on the east approach,1,E
+Traffic moving smoothly from the south,0,S
+Clear the east road for the police car,1,E
+update - light traffic from north,0,N
+Update - clear the east road for the paramedic car,1,E
+Alert: delivery van waiting for passengers on the north road,0,N
+"ambulance responding, entering from the west",1,W
+Slow moving cars on the west road,0,W
+report: rescue van with flashing lights on the east approach,1,E
+light traffic from west,0,W
+Update - please give way to the fire brigade vehicle on the south lane,1,S
+report: bike parked near the west junction,0,W
+report: police van approaching from the north,1,N
+Alert: light traffic from west,0,W
+Info: clear the north road for the medical response vehicle,1,N
+Update - traffic moving smoothly from the south,0,S
+report: urgent: medical response vehicle arriving from the north,1,N
+Info: cyclist parked near the south junction,0,S
+info: fire truck rushing to the junction from the north,1,N
+update - queue of garbage trucks building on the east,0,E
+Info: emergency! fire brigade vehicle heading to the junction from east,1,E
+"Fire station is near the south road, traffic normal",0,S
+report: fire brigade vehicle coming from north side with siren on,1,N
+update - car broke down on the south approach,0,S
+alert: emergency vehicle rushing to the junction from the east,1,E
+update - tractor stopped at the east lane,0,E
+update - fire brigade vehicle coming from south side with siren on,1,S
+info: a few garbage trucks waiting on the south side,0,S
+alert: urgent: rescue van arriving from the south,1,S
+alert: a few cars waiting on the south side,0,S
+info: urgent: fire truck arriving from the north,1,N
+Report: pedestrians crossing at the north arm,0,N
+"fire brigade vehicle responding, entering from the north",1,N
+"ambulance station on the south side, road clear",0,S
+alert: please give way to the fire brigade vehicle on the north lane,1,N
+Report: queue of buss building on the east,0,E
+"siren heard, rescue van on the south road",1,S
+info: road is clear on the south side,0,S
+info: please give way to the fire truck on the east lane,1,E
+"ambulance station on the east side, road clear",0,E
+fire brigade vehicle approaching from the west,1,W
+"Report: ambulance station on the east side, road clear",0,E
+report: fire truck coming from north side with siren on,1,N
+car parked near the east junction,0,E
+"report: ambulance responding, entering from the east",1,E
+Alert: a few school buss waiting on the east side,0,E
+urgent: rescue van arriving from the south,1,S
+"info: fire station is near the south road, traffic normal",0,S
+alert: clear the west road for the police van,1,W
+"Ambulance station on the north side, road clear",0,N
+update - fire engine with flashing lights on the west approach,1,W
+alert: light traffic from east,0,E
+info: ambulance with flashing lights on the south approach,1,S
+Info: road is clear on the west side,0,W
+ambulance coming from west side with siren on,1,W
+report: heavy traffic on the south road,0,S
+info: emergency! fire truck heading to the junction from east,1,E
+Road is clear on the north side,0,N
+alert: fire truck coming from north side with siren on,1,N
+"info: ambulance station on the east side, road clear",0,E
+clear the south road for the rescue van,1,S
+report: pedestrians crossing at the west arm,0,W
+Info: police car approaching from the east,1,E
+info: garbage truck stopped at the west lane,0,W
+Info: please give way to the paramedic car on the south lane,1,S
+report: light traffic from south,0,S
+report: urgent: emergency vehicle arriving from the north,1,N
+info: truck stopped at the south lane,0,S
+info: fire brigade vehicle coming from west side with siren on,1,W
+bike waiting for passengers on the east road,0,E
+update - clear the south road for the emergency vehicle,1,S
+delivery van waiting for passengers on the west road,0,W
+clear the east road for the emergency vehicle,1,E
+info: slow moving taxis on the north road,0,N
+update - clear the north road for the police van,1,N
+a few bikes waiting on the north side,0,N
+Update - fire truck rushing to the junction from the south,1,S
+pedestrians crossing at the east arm,0,E
+"siren heard, paramedic car on the north road",1,N
+info: a few school buss waiting on the north side,0,N
+clear the east road for the fire engine,1,E
+info: light traffic from south,0,S
+Police car rushing to the junction from the north,1,N
+slow moving bikes on the west road,0,W
+police car rushing to the junction from the east,1,E
+Truck stopped at the south lane,0,S
+medical response vehicle coming from north side with siren on,1,N
+alert: police officer directing traffic on the north road,0,N
+Police van approaching from the east,1,E
+alert: bike parked near the north junction,0,N
+"alert: siren heard, rescue van on the west road",1,W
+report: pedestrians crossing at the north arm,0,N
+alert: medical response vehicle coming from west side with siren on,1,W
+"Report: ambulance station on the west side, road clear",0,W
+report: fire engine rushing to the junction from the west,1,W
+light traffic from west,0,W
+Urgent: police car arriving from the north,1,N
+report: police officer directing traffic on the south road,0,S
+clear the north road for the police van,1,N
+pedestrians crossing at the west arm,0,W
+Urgent: fire truck arriving from the north,1,N
+"report: ambulance station on the east side, road clear",0,E
+Alert: police van coming from east side with siren on,1,E
+report: traffic moving smoothly from the west,0,W
+ambulance coming from west side with siren on,1,W
+Slow moving delivery vans on the east road,0,E
+urgent: fire engine arriving from the south,1,S
+school bus broke down on the east approach,0,E
+"info: siren heard, police van on the north road",1,N
+queue of taxis building on the west,0,W
+emergency! paramedic car heading to the junction from east,1,E
+update - road is clear on the north side,0,N
+Clear the west road for the police car,1,W
+road is clear on the north side,0,N
+"siren heard, emergency vehicle on the north road",1,N
+"fire station is near the north road, traffic normal",0,N
+"siren heard, ambulance on the east road",1,E
+Report: light traffic from east,0,E
+update - please give way to the fire truck on the south lane,1,S
+alert: light traffic from north,0,N
+report: fire engine approaching from the west,1,W
+info: queue of delivery vans building on the west,0,W
+Emergency! fire truck heading to the junction from west,1,W
+Alert: police officer directing traffic on the east road,0,E
+alert: fire brigade vehicle coming from south side with siren on,1,S
+info: light traffic from west,0,W
+clear the north road for the paramedic car,1,N
+Info: car stopped at the north lane,0,N
+Update - clear the south road for the fire brigade vehicle,1,S
+report: light traffic from east,0,E
+"info: siren heard, ambulance on the south road",1,S
+police officer directing traffic on the east road,0,E
+info: fire brigade vehicle coming from west side with siren on,1,W
+traffic moving smoothly from the west,0,W
+ambulance rushing to the junction from the east,1,E
+Tractor stopped at the east lane,0,E
+"siren heard, ambulance on the north road",1,N
+bike parked near the east junction,0,E
+Urgent: fire truck arriving from the west,1,W
+Alert: queue of taxis building on the east,0,E
+update - please give way to the fire truck on the south lane,1,S
+report: delivery van broke down on the north approach,0,N
+"Report: rescue van responding, entering from the west",1,W
+queue of taxis building on the north,0,N
+update - fire brigade vehicle approaching from the north,1,N
+Light traffic from west,0,W
+Info: emergency! rescue van heading to the junction from east,1,E
+Report: cyclist parked near the north junction,0,N
+alert: urgent: ambulance arriving from the south,1,S
+alert: queue of trucks building on the west,0,W
+"report: siren heard, fire brigade vehicle on the north road",1,N
+Police officer directing traffic on the west road,0,W
+Alert: rescue van with flashing lights on the east approach,1,E
+queue of cars building on the east,0,E
+police car approaching from the west,1,W
+Update - garbage truck broke down on the east approach,0,E
+emergency! paramedic car heading to the junction from north,1,N
+taxi stopped at the north lane,0,N
+Report: emergency! fire engine heading to the junction from east,1,E
+police officer directing traffic on the north road,0,N
+report: fire engine coming from west side with siren on,1,W
+info: light traffic from north,0,N
+please give way to the fire truck on the south lane,1,S
+info: garbage truck waiting for passengers on the west road,0,W
+Clear the east road for the fire truck,1,E
+Info: slow moving buss on the east road,0,E
+please give way to the fire brigade vehicle on the east lane,1,E
+info: police officer directing traffic on the north road,0,N
+update - paramedic car with flashing lights on the north approach,1,N
+Police officer directing traffic on the north road,0,N
+"alert: rescue van responding, entering from the west",1,W
+"ambulance station on the north side, road clear",0,N
+update - medical response vehicle approaching from the west,1,W
+car waiting for passengers on the west road,0,W
+Police van rushing to the junction from the north,1,N
+light traffic from south,0,S
+info: urgent: medical response vehicle arriving from the east,1,E
+"Update - ambulance station on the north side, road clear",0,N
+"update - siren heard, fire brigade vehicle on the north road",1,N
+Delivery van broke down on the east approach,0,E
+"Info: siren heard, rescue van on the south road",1,S
+"update - fire station is near the south road, traffic normal",0,S
+alert: please give way to the rescue van on the south lane,1,S
+update - bike waiting for passengers on the west road,0,W
+"info: fire truck responding, entering from the north",1,N
+Auto rickshaw stopped at the north lane,0,N
+fire brigade vehicle rushing to the junction from the west,1,W
+update - pedestrians crossing at the south arm,0,S
+info: emergency! police car heading to the junction from east,1,E
+"Alert: ambulance station on the north side, road clear",0,N
+report: rescue van coming from south side with siren on,1,S
+A few auto rickshaws waiting on the south side,0,S
+Clear the west road for the emergency vehicle,1,W
+Report: auto rickshaw waiting for passengers on the south road,0,S
+"rescue van responding, entering from the north",1,N
+delivery van stopped at the south lane,0,S
+"report: siren heard, medical response vehicle on the west road",1,W
+"alert: fire station is near the south road, traffic normal",0,S
+Urgent: fire brigade vehicle arriving from the west,1,W
+cyclist stopped at the west lane,0,W
+Urgent: fire truck arriving from the south,1,S
+info: heavy traffic on the west road,0,W
+info: emergency vehicle rushing to the junction from the south,1,S
+heavy traffic on the north road,0,N
+"Report: police car responding, entering from the west",1,W
+Alert: pedestrians crossing at the north arm,0,N
+alert: police van with flashing lights on the north approach,1,N
+report: auto rickshaw stopped at the west lane,0,W
+Please give way to the fire brigade vehicle on the north lane,1,N
+report: pedestrians crossing at the north arm,0,N
+Alert: medical response vehicle coming from east side with siren on,1,E
+slow moving garbage trucks on the east road,0,E
+"update - siren heard, fire truck on the east road",1,E
+update - pedestrians crossing at the west arm,0,W
+Emergency vehicle approaching from the north,1,N
+update - tractor broke down on the west approach,0,W
+urgent: police van arriving from the north,1,N
+update - scooter waiting for passengers on the north road,0,N
+Please give way to the ambulance on the north lane,1,N
+info: delivery van broke down on the south approach,0,S
+"info: siren heard, paramedic car on the west road",1,W
+Report: auto rickshaw stopped at the west lane,0,W
+report: medical response vehicle approaching from the west,1,W
+info: heavy traffic on the north road,0,N
+rescue van coming from north side with siren on,1,N
+Update - garbage truck stopped at the west lane,0,W
+Emergency vehicle with flashing lights on the north approach,1,N
+Cyclist broke down on the west approach,0,W
+"siren heard, medical response vehicle on the north road",1,N
+pedestrians crossing at the east arm,0,E
+fire truck with flashing lights on the east approach,1,E
+Update - truck waiting for passengers on the east road,0,E
+rescue van approaching from the north,1,N
+a few auto rickshaws waiting on the south side,0,S
+Report: please give way to the paramedic car on the north lane,1,N
+"alert: ambulance station on the east side, road clear",0,E
+"siren heard, paramedic car on the west road",1,W
+Alert: car stopped at the south lane,0,S
+Clear the south road for the emergency vehicle,1,S
+scooter parked near the west junction,0,W
+Alert: fire engine rushing to the junction from the west,1,W
+"info: fire station is near the north road, traffic normal",0,N
+fire truck approaching from the west,1,W
+"alert: fire station is near the east road, traffic normal",0,E
+Urgent: fire brigade vehicle arriving from the west,1,W
+"Fire station is near the south road, traffic normal",0,S
+"report: medical response vehicle responding, entering from the east",1,E
+"info: fire station is near the east road, traffic normal",0,E
+fire brigade vehicle coming from north side with siren on,1,N
+road is clear on the west side,0,W
+Urgent: ambulance arriving from the west,1,W
+"ambulance station on the north side, road clear",0,N
+"rescue van responding, entering from the north",1,N
+Road is clear on the north side,0,N
+Report: fire brigade vehicle coming from south side with siren on,1,S
+Update - light traffic from north,0,N
+"Siren heard, police car on the south road",1,S
+Report: a few trucks waiting on the north side,0,N
+"info: siren heard, emergency vehicle on the west road",1,W
+road is clear on the west side,0,W
+"alert: siren heard, rescue van on the west road",1,W
+"fire station is near the east road, traffic normal",0,E
+info: paramedic car rushing to the junction from the north,1,N
+report: pedestrians crossing at the north arm,0,N
+police car with flashing lights on the east approach,1,E
+a few auto rickshaws waiting on the north side,0,N
+"Siren heard, rescue van on the east road",1,E
+Car parked near the north junction,0,N
+report: clear the west road for the fire truck,1,W
+alert: traffic moving smoothly from the north,0,N
+report: fire engine coming from north side with siren on,1,N
+report: light traffic from south,0,S
+info: medical response vehicle coming from north side with siren on,1,N
+info: school bus waiting for passengers on the south road,0,S
+fire engine with flashing lights on the east approach,1,E
+truck stopped at the west lane,0,W
+fire brigade vehicle approaching from the north,1,N
+info: auto rickshaw parked near the south junction,0,S
+alert: urgent: emergency vehicle arriving from the north,1,N
+Info: slow moving cars on the north road,0,N
+Alert: rescue van coming from west side with siren on,1,W
+pedestrians crossing at the north arm,0,N
+fire truck with flashing lights on the west approach,1,W
+info: traffic moving smoothly from the east,0,E
+fire truck approaching from the east,1,E
+Pedestrians crossing at the south arm,0,S
+Info: police van coming from west side with siren on,1,W
+alert: a few scooters waiting on the west side,0,W
+Clear the west road for the rescue van,1,W
+report: police officer directing traffic on the south road,0,S
+urgent: medical response vehicle arriving from the east,1,E
+tractor parked near the east junction,0,E
+report: rescue van rushing to the junction from the east,1,E
+Report: traffic moving smoothly from the east,0,E
+Report: medical response vehicle coming from south side with siren on,1,S
+Alert: heavy traffic on the north road,0,N
+info: ambulance with flashing lights on the east approach,1,E
+"update - ambulance station on the west side, road clear",0,W
+report: clear the west road for the paramedic car,1,W
+heavy traffic on the north road,0,N
+Report: urgent: paramedic car arriving from the north,1,N
+alert: pedestrians crossing at the north arm,0,N
+Clear the north road for the ambulance,1,N
+info: queue of auto rickshaws building on the north,0,N
+"Update - rescue van responding, entering from the west",1,W
+Alert: auto rickshaw broke down on the north approach,0,N
+report: paramedic car coming from north side with siren on,1,N
+"fire station is near the east road, traffic normal",0,E
+report: clear the west road for the police van,1,W
+Alert: road is clear on the north side,0,N
+urgent: fire engine arriving from the east,1,E
+"ambulance station on the west side, road clear",0,W
+report: ambulance rushing to the junction from the south,1,S
+Alert: slow moving cars on the east road,0,E
+clear the north road for the fire brigade vehicle,1,N
+Road is clear on the north side,0,N
+"alert: siren heard, fire brigade vehicle on the south road",1,S
+info: pedestrians crossing at the north arm,0,N
+medical response vehicle approaching from the north,1,N
+alert: delivery van waiting for passengers on the east road,0,E
+info: paramedic car with flashing lights on the south approach,1,S
+a few bikes waiting on the east side,0,E
+info: police car approaching from the east,1,E
+Report: scooter parked near the south junction,0,S
+alert: paramedic car coming from east side with siren on,1,E
+report: tractor stopped at the north lane,0,N
+"Report: police van responding, entering from the west",1,W
+"fire station is near the east road, traffic normal",0,E
+please give way to the police van on the east lane,1,E
+queue of tractors building on the west,0,W
+"Report: ambulance responding, entering from the south",1,S
+alert: tractor waiting for passengers on the west road,0,W
+info: police car coming from east side with siren on,1,E
+"update - ambulance station on the east side, road clear",0,E
+Urgent: police van arriving from the west,1,W
+alert: queue of auto rickshaws building on the east,0,E
+"police van responding, entering from the north",1,N
+report: queue of tractors building on the south,0,S
+"Info: siren heard, emergency vehicle on the north road",1,N
+alert: light traffic from north,0,N
+fire brigade vehicle approaching from the west,1,W
+Garbage truck broke down on the north approach,0,N
+Medical response vehicle with flashing lights on the west approach,1,W
+"ambulance station on the north side, road clear",0,N
+"Update - police car responding, entering from the east",1,E
+car parked near the south junction,0,S
+Alert: clear the west road for the paramedic car,1,W
+update - a few scooters waiting on the east side,0,E
+Urgent: emergency vehicle arriving from the south,1,S
+"fire station is near the west road, traffic normal",0,W
+Urgent: police van arriving from the west,1,W
+a few trucks waiting on the east side,0,E
+info: please give way to the fire truck on the north lane,1,N
+police officer directing traffic on the south road,0,S
+Alert: please give way to the fire engine on the north lane,1,N
+pedestrians crossing at the west arm,0,W
+info: rescue van rushing to the junction from the west,1,W
+Bus broke down on the west approach,0,W
+alert: emergency! medical response vehicle heading to the junction from north,1,N
+update - police officer directing traffic on the west road,0,W
+report: fire engine rushing to the junction from the east,1,E
+"fire station is near the north road, traffic normal",0,N
+report: urgent: ambulance arriving from the east,1,E
+alert: slow moving taxis on the south road,0,S
+clear the west road for the police van,1,W
+report: a few school buss waiting on the south side,0,S
+Alert: emergency! fire truck heading to the junction from west,1,W
+a few tractors waiting on the east side,0,E
+please give way to the fire brigade vehicle on the south lane,1,S
+update - police officer directing traffic on the south road,0,S
+"Update - ambulance responding, entering from the south",1,S
+alert: traffic moving smoothly from the south,0,S
+Report: emergency! rescue van heading to the junction from west,1,W
+A few school buss waiting on the west side,0,W
+ambulance with flashing lights on the east approach,1,E
+A few taxis waiting on the east side,0,E
+"info: fire brigade vehicle responding, entering from the east",1,E
+update - traffic moving smoothly from the north,0,N
+Rescue van rushing to the junction from the east,1,E
+report: traffic moving smoothly from the west,0,W
+ambulance approaching from the west,1,W
+"fire station is near the north road, traffic normal",0,N
+urgent: police van arriving from the north,1,N
+info: slow moving buss on the east road,0,E
+"fire truck responding, entering from the north",1,N
+info: road is clear on the south side,0,S
+update - clear the east road for the fire truck,1,E
+Queue of scooters building on the east,0,E
+"siren heard, fire engine on the south road",1,S
+Alert: light traffic from north,0,N
+Paramedic car rushing to the junction from the south,1,S
+"alert: ambulance station on the east side, road clear",0,E
+fire brigade vehicle coming from west side with siren on,1,W
+Slow moving tractors on the north road,0,N
+"update - siren heard, fire engine on the west road",1,W
+Info: queue of garbage trucks building on the south,0,S
+Rescue van with flashing lights on the south approach,1,S
+Report: queue of tractors building on the south,0,S
+"Report: fire brigade vehicle responding, entering from the south",1,S
+light traffic from west,0,W
+info: fire brigade vehicle approaching from the north,1,N
+Info: auto rickshaw waiting for passengers on the north road,0,N
+"police car responding, entering from the south",1,S
+alert: traffic moving smoothly from the north,0,N
+ambulance coming from north side with siren on,1,N
+report: road is clear on the north side,0,N
+"alert: siren heard, paramedic car on the north road",1,N
+info: pedestrians crossing at the south arm,0,S
+info: urgent: ambulance arriving from the south,1,S
+heavy traffic on the west road,0,W
+paramedic car coming from south side with siren on,1,S
+info: bike parked near the west junction,0,W
+alert: emergency! fire engine heading to the junction from north,1,N
+"info: fire station is near the south road, traffic normal",0,S
+"report: fire engine responding, entering from the south",1,S
+"ambulance station on the north side, road clear",0,N
+Emergency! police van heading to the junction from south,1,S
+Update - traffic moving smoothly from the east,0,E
+report: clear the south road for the ambulance,1,S
+Update - traffic moving smoothly from the north,0,N
+"siren heard, medical response vehicle on the west road",1,W
+Update - light traffic from east,0,E
+Update - paramedic car approaching from the west,1,W
+update - bike parked near the west junction,0,W
+"Ambulance responding, entering from the north",1,N
+info: heavy traffic on the south road,0,S
+"alert: fire truck responding, entering from the west",1,W
+"alert: ambulance station on the south side, road clear",0,S
+update - clear the south road for the police van,1,S
+"Report: ambulance station on the east side, road clear",0,E
+alert: fire truck with flashing lights on the south approach,1,S
+report: scooter stopped at the east lane,0,E
+paramedic car rushing to the junction from the west,1,W
+info: light traffic from north,0,N
+info: clear the south road for the fire truck,1,S
+road is clear on the east side,0,E
+Info: please give way to the fire engine on the north lane,1,N
+police officer directing traffic on the west road,0,W
+Alert: clear the north road for the fire truck,1,N
+car stopped at the east lane,0,E
+fire engine rushing to the junction from the east,1,E
+pedestrians crossing at the north arm,0,N
+alert: please give way to the rescue van on the west lane,1,W
+alert: police officer directing traffic on the east road,0,E
+"alert: siren heard, fire brigade vehicle on the south road",1,S
+info: bike stopped at the north lane,0,N
+Emergency! police van heading to the junction from south,1,S
+scooter waiting for passengers on the west road,0,W
+"Police car responding, entering from the north",1,N
+Bus parked near the east junction,0,E
+alert: fire truck coming from north side with siren on,1,N
+report: pedestrians crossing at the north arm,0,N
+update - fire truck coming from south side with siren on,1,S
+update - queue of auto rickshaws building on the south,0,S
+Urgent: medical response vehicle arriving from the west,1,W
+info: heavy traffic on the north road,0,N
+police van coming from south side with siren on,1,S
+Scooter stopped at the north lane,0,N
+Info: emergency! fire truck heading to the junction from north,1,N
+light traffic from west,0,W
+alert: urgent: police car arriving from the east,1,E
+a few trucks waiting on the east side,0,E
+Info: emergency! emergency vehicle heading to the junction from south,1,S
+bike stopped at the east lane,0,E
+Info: please give way to the police van on the south lane,1,S
+car stopped at the east lane,0,E
+"siren heard, fire truck on the west road",1,W
+A few bikes waiting on the east side,0,E
+update - medical response vehicle coming from west side with siren on,1,W
+Heavy traffic on the south road,0,S
+Urgent: fire truck arriving from the east,1,E
+update - a few buss waiting on the west side,0,W
+Update - rescue van rushing to the junction from the west,1,W
+report: road is clear on the west side,0,W
+Urgent: medical response vehicle arriving from the east,1,E
+school bus waiting for passengers on the south road,0,S
+medical response vehicle coming from west side with siren on,1,W
+"fire station is near the east road, traffic normal",0,E
+please give way to the fire engine on the east lane,1,E
+auto rickshaw stopped at the east lane,0,E
+info: fire engine rushing to the junction from the east,1,E
+A few garbage trucks waiting on the west side,0,W
+alert: ambulance rushing to the junction from the south,1,S
+alert: auto rickshaw parked near the east junction,0,E
+"Update - police car responding, entering from the east",1,E
+alert: heavy traffic on the west road,0,W
+alert: medical response vehicle approaching from the north,1,N
+alert: light traffic from west,0,W
+police van with flashing lights on the east approach,1,E
+Info: garbage truck stopped at the south lane,0,S
+"paramedic car responding, entering from the south",1,S
+Alert: heavy traffic on the west road,0,W
+Fire engine with flashing lights on the east approach,1,E
+Garbage truck waiting for passengers on the west road,0,W
+Update - fire brigade vehicle approaching from the east,1,E
+"report: fire station is near the north road, traffic normal",0,N
+fire engine approaching from the west,1,W
+queue of garbage trucks building on the south,0,S
+please give way to the fire truck on the west lane,1,W
+road is clear on the north side,0,N
+report: fire truck approaching from the east,1,E
+"info: fire station is near the west road, traffic normal",0,W
+"alert: siren heard, fire engine on the south road",1,S
+Police officer directing traffic on the east road,0,E
+"info: fire brigade vehicle responding, entering from the south",1,S
+tractor stopped at the north lane,0,N
+"update - emergency vehicle responding, entering from the west",1,W
+info: car stopped at the east lane,0,E
+emergency vehicle approaching from the east,1,E
+Cyclist waiting for passengers on the south road,0,S
+info: urgent: fire engine arriving from the south,1,S
+report: bus parked near the north junction,0,N
+Alert: please give way to the rescue van on the south lane,1,S
+Queue of garbage trucks building on the north,0,N
+update - ambulance with flashing lights on the south approach,1,S
+Truck stopped at the north lane,0,N
+info: urgent: fire brigade vehicle arriving from the west,1,W
+Light traffic from south,0,S
+report: fire truck approaching from the east,1,E
+Slow moving cyclists on the east road,0,E
+clear the east road for the rescue van,1,E
+Info: light traffic from east,0,E
+clear the north road for the paramedic car,1,N
+alert: garbage truck parked near the north junction,0,N
+info: medical response vehicle rushing to the junction from the north,1,N
+info: slow moving tractors on the north road,0,N
+report: fire truck coming from west side with siren on,1,W
+"fire station is near the north road, traffic normal",0,N
+alert: urgent: ambulance arriving from the west,1,W
+A few cyclists waiting on the south side,0,S
+Report: fire truck approaching from the east,1,E
+Road is clear on the east side,0,E
+Info: police car rushing to the junction from the west,1,W
+Pedestrians crossing at the north arm,0,N
+update - clear the west road for the police car,1,W
+report: road is clear on the north side,0,N
+Ambulance approaching from the north,1,N
+heavy traffic on the east road,0,E
+Info: rescue van with flashing lights on the east approach,1,E
+update - tractor broke down on the south approach,0,S
+ambulance approaching from the south,1,S
+report: pedestrians crossing at the south arm,0,S
+report: emergency! fire brigade vehicle heading to the junction from east,1,E
+info: heavy traffic on the south road,0,S
+report: clear the east road for the emergency vehicle,1,E
+info: garbage truck stopped at the west lane,0,W
+fire engine rushing to the junction from the south,1,S
+Info: tractor stopped at the west lane,0,W
+emergency! fire engine heading to the junction from north,1,N
+update - garbage truck broke down on the west approach,0,W
+paramedic car coming from west side with siren on,1,W
+Queue of taxis building on the south,0,S
+Report: urgent: fire truck arriving from the south,1,S
+Info: traffic moving smoothly from the north,0,N
+rescue van coming from west side with siren on,1,W
+Report: road is clear on the north side,0,N
+"siren heard, fire brigade vehicle on the west road",1,W
+auto rickshaw stopped at the west lane,0,W
+Info: urgent: fire truck arriving from the west,1,W
+report: garbage truck broke down on the north approach,0,N
+Report: please give way to the medical response vehicle on the west lane,1,W
+alert: school bus parked near the south junction,0,S
+"Report: siren heard, fire truck on the east road",1,E
+"ambulance station on the west side, road clear",0,W
+"alert: siren heard, fire engine on the west road",1,W
+light traffic from east,0,E
+Update - emergency! fire engine heading to the junction from south,1,S
+report: road is clear on the east side,0,E
+fire engine coming from west side with siren on,1,W
+heavy traffic on the west road,0,W
+"info: siren heard, fire truck on the west road",1,W
+report: taxi broke down on the south approach,0,S
+report: paramedic car rushing to the junction from the east,1,E
+taxi parked near the north junction,0,N
+alert: urgent: ambulance arriving from the south,1,S
+update - pedestrians crossing at the north arm,0,N
+alert: urgent: police car arriving from the east,1,E
+car parked near the south junction,0,S
+update - police car coming from south side with siren on,1,S
+slow moving buss on the west road,0,W
+Paramedic car coming from south side with siren on,1,S
+Report: traffic moving smoothly from the south,0,S
+Emergency! ambulance heading to the junction from west,1,W
+"Fire station is near the east road, traffic normal",0,E
+please give way to the ambulance on the west lane,1,W
+delivery van stopped at the west lane,0,W
+Rescue van with flashing lights on the east approach,1,E
+delivery van waiting for passengers on the west road,0,W
+update - ambulance coming from west side with siren on,1,W
+police officer directing traffic on the east road,0,E
+info: clear the west road for the fire engine,1,W
+"ambulance station on the west side, road clear",0,W
+alert: clear the west road for the ambulance,1,W
+Report: traffic moving smoothly from the west,0,W
+"siren heard, fire brigade vehicle on the north road",1,N
+Heavy traffic on the east road,0,E
+please give way to the emergency vehicle on the south lane,1,S
+update - auto rickshaw parked near the west junction,0,W
+fire truck coming from west side with siren on,1,W
+Report: road is clear on the south side,0,S
+info: fire engine rushing to the junction from the north,1,N
+Tractor stopped at the west lane,0,W
+update - please give way to the police van on the north lane,1,N
+Report: police officer directing traffic on the north road,0,N
+"siren heard, emergency vehicle on the east road",1,E
+"ambulance station on the east side, road clear",0,E
+medical response vehicle rushing to the junction from the west,1,W
+a few delivery vans waiting on the north side,0,N
+rescue van with flashing lights on the south approach,1,S
+Report: traffic moving smoothly from the east,0,E
+"emergency vehicle responding, entering from the south",1,S
+Alert: slow moving trucks on the east road,0,E
+emergency vehicle with flashing lights on the south approach,1,S
+alert: taxi broke down on the south approach,0,S
+info: fire truck with flashing lights on the south approach,1,S
+info: heavy traffic on the north road,0,N
+"paramedic car responding, entering from the east",1,E
+taxi broke down on the north approach,0,N
+report: clear the south road for the emergency vehicle,1,S
+Heavy traffic on the south road,0,S
+alert: urgent: paramedic car arriving from the south,1,S
+Info: road is clear on the east side,0,E
+"Siren heard, fire engine on the south road",1,S
+info: road is clear on the east side,0,E
+report: police van coming from north side with siren on,1,N
+light traffic from south,0,S
+clear the north road for the emergency vehicle,1,N
+heavy traffic on the north road,0,N
+urgent: fire engine arriving from the north,1,N
+"update - ambulance station on the south side, road clear",0,S
+Paramedic car approaching from the west,1,W
+auto rickshaw stopped at the north lane,0,N
+alert: emergency! emergency vehicle heading to the junction from south,1,S
+"update - ambulance station on the north side, road clear",0,N
+fire engine with flashing lights on the east approach,1,E
+Report: police officer directing traffic on the north road,0,N
+report: fire brigade vehicle approaching from the east,1,E
+report: light traffic from west,0,W
+emergency! police car heading to the junction from north,1,N
+"Alert: fire station is near the north road, traffic normal",0,N
+Update - fire truck approaching from the north,1,N
+truck broke down on the east approach,0,E
+"Alert: emergency vehicle responding, entering from the south",1,S
+update - police officer directing traffic on the south road,0,S
+Report: fire truck coming from north side with siren on,1,N
+queue of school buss building on the south,0,S
+alert: emergency! rescue van heading to the junction from east,1,E
+info: road is clear on the west side,0,W
+please give way to the rescue van on the south lane,1,S
+Light traffic from north,0,N
+"siren heard, police car on the south road",1,S
+alert: a few garbage trucks waiting on the north side,0,N
+Please give way to the ambulance on the west lane,1,W
+update - light traffic from north,0,N
+"siren heard, ambulance on the south road",1,S
+"Info: fire station is near the north road, traffic normal",0,N
+info: urgent: ambulance arriving from the south,1,S
+Report: delivery van parked near the north junction,0,N
+paramedic car with flashing lights on the north approach,1,N
+Update - a few trucks waiting on the east side,0,E
+please give way to the fire truck on the east lane,1,E
+update - car stopped at the west lane,0,W
+police van rushing to the junction from the east,1,E
+Info: school bus parked near the south junction,0,S
+please give way to the medical response vehicle on the north lane,1,N
+traffic moving smoothly from the north,0,N
+alert: please give way to the emergency vehicle on the west lane,1,W
+slow moving auto rickshaws on the west road,0,W
+info: urgent: emergency vehicle arriving from the north,1,N
+"report: ambulance station on the east side, road clear",0,E
+"siren heard, rescue van on the east road",1,E
+"info: ambulance station on the east side, road clear",0,E
+info: clear the west road for the emergency vehicle,1,W
+info: heavy traffic on the north road,0,N
+Please give way to the paramedic car on the west lane,1,W
+light traffic from south,0,S
+Info: emergency! medical response vehicle heading to the junction from north,1,N
+report: tractor parked near the west junction,0,W
+Please give way to the ambulance on the north lane,1,N
+update - pedestrians crossing at the north arm,0,N
+Update - please give way to the fire brigade vehicle on the south lane,1,S
+info: bus waiting for passengers on the west road,0,W
+"siren heard, emergency vehicle on the east road",1,E
+Police officer directing traffic on the south road,0,S
+"siren heard, police car on the west road",1,W
+Update - a few scooters waiting on the north side,0,N
+Alert: emergency! police van heading to the junction from east,1,E
+road is clear on the east side,0,E
+update - rescue van rushing to the junction from the south,1,S
+a few cyclists waiting on the east side,0,E
+Update - fire engine rushing to the junction from the north,1,N
+light traffic from east,0,E
+"rescue van responding, entering from the east",1,E
+update - pedestrians crossing at the north arm,0,N
+Alert: clear the north road for the paramedic car,1,N
+heavy traffic on the west road,0,W
+report: fire brigade vehicle approaching from the north,1,N
+Info: pedestrians crossing at the south arm,0,S
+"update - medical response vehicle responding, entering from the west",1,W
+update - a few garbage trucks waiting on the west side,0,W
+fire engine approaching from the south,1,S
+Pedestrians crossing at the south arm,0,S
+alert: medical response vehicle coming from east side with siren on,1,E
+info: light traffic from west,0,W
+clear the south road for the police car,1,S
+update - light traffic from north,0,N
+"report: fire truck responding, entering from the west",1,W
+Update - heavy traffic on the east road,0,E
+"Report: emergency vehicle responding, entering from the west",1,W
+report: light traffic from north,0,N
+"info: police van responding, entering from the south",1,S
+alert: road is clear on the east side,0,E
+"emergency vehicle responding, entering from the west",1,W
+school bus broke down on the east approach,0,E
+paramedic car with flashing lights on the east approach,1,E
+"report: ambulance station on the north side, road clear",0,N
+"Siren heard, rescue van on the west road",1,W
+Update - a few cars waiting on the north side,0,N
+police van approaching from the east,1,E
+"alert: ambulance station on the south side, road clear",0,S
+info: fire engine rushing to the junction from the north,1,N
+info: scooter waiting for passengers on the south road,0,S
+police van approaching from the south,1,S
+Alert: traffic moving smoothly from the east,0,E
+Police van coming from west side with siren on,1,W
+info: queue of cyclists building on the south,0,S
+report: police car coming from east side with siren on,1,E
+Alert: police officer directing traffic on the east road,0,E
+fire engine approaching from the west,1,W
+"report: fire station is near the north road, traffic normal",0,N
+Rescue van approaching from the south,1,S
+"Report: fire station is near the east road, traffic normal",0,E
+update - clear the west road for the emergency vehicle,1,W
+garbage truck waiting for passengers on the south road,0,S
+"info: siren heard, rescue van on the south road",1,S
+info: pedestrians crossing at the north arm,0,N
+emergency! rescue van heading to the junction from north,1,N
+Report: road is clear on the west side,0,W
+update - emergency! ambulance heading to the junction from south,1,S
+report: a few cars waiting on the south side,0,S
+"Alert: emergency vehicle responding, entering from the west",1,W
+update - a few scooters waiting on the west side,0,W
+"medical response vehicle responding, entering from the north",1,N
+cyclist parked near the north junction,0,N
+Update - paramedic car approaching from the west,1,W
+Taxi broke down on the south approach,0,S
+report: fire brigade vehicle with flashing lights on the south approach,1,S
+Car parked near the east junction,0,E
+report: emergency! police car heading to the junction from south,1,S
+garbage truck waiting for passengers on the east road,0,E
+Info: emergency! police car heading to the junction from north,1,N
+delivery van stopped at the east lane,0,E
+fire truck approaching from the south,1,S
+alert: pedestrians crossing at the west arm,0,W
+Update - medical response vehicle coming from west side with siren on,1,W
+alert: police officer directing traffic on the south road,0,S
+"alert: siren heard, fire engine on the east road",1,E
+a few tractors waiting on the east side,0,E
+info: police car approaching from the east,1,E
+heavy traffic on the north road,0,N
+"police car responding, entering from the west",1,W
+school bus parked near the north junction,0,N
+Police car approaching from the south,1,S
+"fire station is near the south road, traffic normal",0,S
+update - fire brigade vehicle with flashing lights on the north approach,1,N
+Alert: pedestrians crossing at the south arm,0,S
+"update - fire engine responding, entering from the north",1,N
+report: taxi stopped at the north lane,0,N
+report: fire engine with flashing lights on the east approach,1,E
+pedestrians crossing at the east arm,0,E
+update - please give way to the paramedic car on the south lane,1,S
+scooter stopped at the south lane,0,S
+Alert: emergency vehicle with flashing lights on the west approach,1,W
+slow moving cyclists on the west road,0,W
+alert: urgent: emergency vehicle arriving from the east,1,E
+slow moving taxis on the south road,0,S
+alert: clear the east road for the fire engine,1,E
+report: a few tractors waiting on the west side,0,W
+alert: emergency! fire brigade vehicle heading to the junction from west,1,W
+heavy traffic on the south road,0,S
+alert: rescue van coming from west side with siren on,1,W
+tractor stopped at the east lane,0,E
+"update - siren heard, medical response vehicle on the north road",1,N
+police officer directing traffic on the south road,0,S
+fire brigade vehicle approaching from the south,1,S
+police officer directing traffic on the north road,0,N
+please give way to the fire brigade vehicle on the north lane,1,N
+queue of garbage trucks building on the west,0,W
+alert: paramedic car approaching from the south,1,S
+update - queue of taxis building on the west,0,W
+Police car approaching from the east,1,E
+report: auto rickshaw broke down on the west approach,0,W
+report: emergency! police van heading to the junction from west,1,W
+info: heavy traffic on the east road,0,E
+paramedic car with flashing lights on the south approach,1,S
+report: slow moving tractors on the north road,0,N
+Info: medical response vehicle with flashing lights on the north approach,1,N
+update - traffic moving smoothly from the north,0,N
+Report: please give way to the police car on the east lane,1,E
+light traffic from west,0,W
+info: clear the east road for the police car,1,E
+Alert: scooter parked near the south junction,0,S
+please give way to the police van on the south lane,1,S
+"update - fire station is near the west road, traffic normal",0,W
+"Update - rescue van responding, entering from the south",1,S
+pedestrians crossing at the west arm,0,W
+paramedic car rushing to the junction from the north,1,N
+info: school bus broke down on the east approach,0,E
+emergency! police van heading to the junction from south,1,S
+school bus broke down on the east approach,0,E
+"report: police van responding, entering from the north",1,N
+report: heavy traffic on the east road,0,E
+info: urgent: emergency vehicle arriving from the north,1,N
+Road is clear on the west side,0,W
+update - clear the west road for the police van,1,W
+Info: heavy traffic on the north road,0,N
+info: fire truck approaching from the east,1,E
+update - police officer directing traffic on the east road,0,E
+police car rushing to the junction from the north,1,N
+auto rickshaw waiting for passengers on the east road,0,E
+"alert: ambulance responding, entering from the east",1,E
+info: heavy traffic on the west road,0,W
+emergency! emergency vehicle heading to the junction from west,1,W
+taxi broke down on the west approach,0,W
+alert: ambulance rushing to the junction from the north,1,N
+info: queue of scooters building on the north,0,N
+"report: fire truck responding, entering from the north",1,N
+report: bike broke down on the south approach,0,S
+fire brigade vehicle with flashing lights on the north approach,1,N
+pedestrians crossing at the west arm,0,W
+Please give way to the rescue van on the south lane,1,S
+update - slow moving garbage trucks on the south road,0,S
+update - fire engine with flashing lights on the west approach,1,W
+alert: traffic moving smoothly from the north,0,N
+Rescue van coming from west side with siren on,1,W
+report: light traffic from west,0,W
+update - emergency! rescue van heading to the junction from east,1,E
+pedestrians crossing at the east arm,0,E
+fire brigade vehicle with flashing lights on the south approach,1,S
+heavy traffic on the south road,0,S
+Emergency vehicle coming from east side with siren on,1,E
+alert: heavy traffic on the south road,0,S
+info: police van approaching from the north,1,N
+info: police officer directing traffic on the west road,0,W
+update - ambulance coming from east side with siren on,1,E
+update - slow moving trucks on the west road,0,W
+update - please give way to the emergency vehicle on the south lane,1,S
+Heavy traffic on the east road,0,E
+alert: emergency! emergency vehicle heading to the junction from east,1,E
+alert: heavy traffic on the west road,0,W
+alert: rescue van rushing to the junction from the south,1,S
+Alert: queue of taxis building on the south,0,S
+"update - police van responding, entering from the east",1,E
+Bus parked near the west junction,0,W
+"info: siren heard, police car on the south road",1,S
+"fire station is near the south road, traffic normal",0,S
+update - emergency! ambulance heading to the junction from south,1,S
+alert: school bus stopped at the south lane,0,S
+alert: urgent: police car arriving from the west,1,W
+Bike stopped at the east lane,0,E
+Info: ambulance with flashing lights on the south approach,1,S
+light traffic from east,0,E
+alert: ambulance with flashing lights on the west approach,1,W
+cyclist waiting for passengers on the north road,0,N
+"Police car responding, entering from the east",1,E
+"ambulance station on the west side, road clear",0,W
+Info: fire engine with flashing lights on the east approach,1,E
+"fire station is near the west road, traffic normal",0,W
+info: medical response vehicle approaching from the west,1,W
+Update - road is clear on the south side,0,S
+police van with flashing lights on the north approach,1,N
+a few cars waiting on the north side,0,N
+fire engine rushing to the junction from the north,1,N
+alert: police officer directing traffic on the east road,0,E
+medical response vehicle rushing to the junction from the south,1,S
+"update - ambulance station on the south side, road clear",0,S
+Info: urgent: rescue van arriving from the north,1,N
+"ambulance station on the north side, road clear",0,N
+Report: clear the west road for the paramedic car,1,W
+update - a few cyclists waiting on the south side,0,S
+alert: police car coming from north side with siren on,1,N
+pedestrians crossing at the west arm,0,W
+Clear the south road for the ambulance,1,S
+alert: traffic moving smoothly from the south,0,S
+Clear the east road for the police van,1,E
+update - scooter waiting for passengers on the east road,0,E
+please give way to the medical response vehicle on the north lane,1,N
+Update - cyclist parked near the south junction,0,S
+Report: clear the west road for the fire brigade vehicle,1,W
+Police officer directing traffic on the west road,0,W
+report: clear the south road for the rescue van,1,S
+Queue of taxis building on the north,0,N
+Alert: urgent: medical response vehicle arriving from the south,1,S
+info: a few school buss waiting on the south side,0,S
+please give way to the ambulance on the south lane,1,S
+Update - slow moving scooters on the north road,0,N
+Please give way to the paramedic car on the west lane,1,W
+info: traffic moving smoothly from the east,0,E
+urgent: emergency vehicle arriving from the north,1,N
+report: scooter waiting for passengers on the east road,0,E
+report: rescue van coming from west side with siren on,1,W
+Garbage truck stopped at the north lane,0,N
+Report: urgent: rescue van arriving from the east,1,E
+"report: ambulance station on the south side, road clear",0,S
+"report: siren heard, emergency vehicle on the north road",1,N
+pedestrians crossing at the north arm,0,N
+Alert: emergency vehicle coming from south side with siren on,1,S
+"fire station is near the west road, traffic normal",0,W
+Report: fire truck rushing to the junction from the east,1,E
+pedestrians crossing at the north arm,0,N
+"update - siren heard, police car on the east road",1,E
+Report: car waiting for passengers on the south road,0,S
+Emergency! ambulance heading to the junction from west,1,W
+Info: pedestrians crossing at the south arm,0,S
+clear the north road for the emergency vehicle,1,N
+alert: police officer directing traffic on the south road,0,S
+"alert: siren heard, police car on the south road",1,S
+garbage truck stopped at the west lane,0,W
+"alert: paramedic car responding, entering from the north",1,N
+traffic moving smoothly from the east,0,E
+Urgent: fire brigade vehicle arriving from the north,1,N
+alert: garbage truck waiting for passengers on the south road,0,S
+"siren heard, fire brigade vehicle on the west road",1,W
+"update - ambulance station on the west side, road clear",0,W
+report: fire truck approaching from the east,1,E
+road is clear on the west side,0,W
+please give way to the police car on the east lane,1,E
+"fire station is near the west road, traffic normal",0,W
+medical response vehicle with flashing lights on the south approach,1,S
+info: queue of buss building on the east,0,E
+update - police van with flashing lights on the west approach,1,W
+"alert: ambulance station on the east side, road clear",0,E
+urgent: fire truck arriving from the south,1,S
+truck parked near the north junction,0,N
+info: please give way to the emergency vehicle on the west lane,1,W
+Taxi stopped at the west lane,0,W
+Report: urgent: paramedic car arriving from the north,1,N
+queue of trucks building on the north,0,N
+emergency! police car heading to the junction from west,1,W
+auto rickshaw stopped at the east lane,0,E
+Report: clear the south road for the emergency vehicle,1,S
+alert: garbage truck stopped at the west lane,0,W
+"Info: siren heard, rescue van on the south road",1,S
+bike broke down on the north approach,0,N
+report: rescue van approaching from the north,1,N
+Update - light traffic from west,0,W
+paramedic car rushing to the junction from the east,1,E
+alert: taxi waiting for passengers on the north road,0,N
+Alert: police car with flashing lights on the west approach,1,W
+pedestrians crossing at the south arm,0,S
+Fire truck coming from west side with siren on,1,W
+report: queue of delivery vans building on the south,0,S
+"siren heard, fire truck on the west road",1,W
+delivery van waiting for passengers on the south road,0,S
+"rescue van responding, entering from the east",1,E
+queue of delivery vans building on the west,0,W
+info: please give way to the rescue van on the west lane,1,W
+"report: fire station is near the west road, traffic normal",0,W
+rescue van with flashing lights on the north approach,1,N
+Light traffic from north,0,N
+please give way to the emergency vehicle on the west lane,1,W
+Traffic moving smoothly from the west,0,W
+"fire truck responding, entering from the west",1,W
+update - pedestrians crossing at the south arm,0,S
+report: urgent: ambulance arriving from the north,1,N
+"ambulance station on the south side, road clear",0,S
+please give way to the fire engine on the west lane,1,W
+"Alert: ambulance station on the west side, road clear",0,W
+info: rescue van rushing to the junction from the east,1,E
+Report: light traffic from east,0,E
+police car rushing to the junction from the west,1,W
+report: car stopped at the west lane,0,W
+medical response vehicle coming from west side with siren on,1,W
+Info: road is clear on the east side,0,E
+emergency vehicle rushing to the junction from the north,1,N
+Police officer directing traffic on the south road,0,S
+fire engine rushing to the junction from the south,1,S
+alert: bike stopped at the east lane,0,E
+Medical response vehicle with flashing lights on the west approach,1,W
+"fire station is near the south road, traffic normal",0,S
+"Ambulance responding, entering from the east",1,E
+Update - light traffic from north,0,N
+Info: fire engine approaching from the north,1,N
+Pedestrians crossing at the west arm,0,W
+clear the east road for the paramedic car,1,E
+Update - heavy traffic on the south road,0,S
+clear the north road for the police van,1,N
+Alert: taxi stopped at the east lane,0,E
+report: fire truck coming from west side with siren on,1,W
+auto rickshaw parked near the east junction,0,E
+Clear the south road for the fire brigade vehicle,1,S
+Info: heavy traffic on the west road,0,W
+urgent: fire brigade vehicle arriving from the south,1,S
+info: delivery van stopped at the east lane,0,E
+Ambulance with flashing lights on the south approach,1,S
+police officer directing traffic on the west road,0,W
+info: rescue van rushing to the junction from the south,1,S
+"Fire station is near the west road, traffic normal",0,W
+fire brigade vehicle approaching from the west,1,W
+"Update - ambulance station on the north side, road clear",0,N
+"update - emergency vehicle responding, entering from the south",1,S
+Alert: road is clear on the north side,0,N
+Info: emergency! ambulance heading to the junction from east,1,E
+alert: queue of school buss building on the east,0,E
+alert: clear the west road for the fire truck,1,W
+pedestrians crossing at the south arm,0,S
+"rescue van responding, entering from the north",1,N
+garbage truck waiting for passengers on the west road,0,W
+please give way to the paramedic car on the south lane,1,S
+"info: ambulance station on the west side, road clear",0,W
+clear the east road for the medical response vehicle,1,E
+update - garbage truck waiting for passengers on the north road,0,N
+update - fire engine with flashing lights on the east approach,1,E
+Report: garbage truck stopped at the west lane,0,W
+"alert: siren heard, police car on the east road",1,E
+traffic moving smoothly from the west,0,W
+police van approaching from the east,1,E
+alert: queue of trucks building on the south,0,S
+Alert: please give way to the police car on the west lane,1,W
+Truck parked near the south junction,0,S
+info: clear the west road for the rescue van,1,W
+info: car stopped at the south lane,0,S
+please give way to the rescue van on the north lane,1,N
+info: traffic moving smoothly from the west,0,W
+"Report: siren heard, police car on the west road",1,W
+traffic moving smoothly from the east,0,E
+emergency! police van heading to the junction from south,1,S
+"alert: fire station is near the west road, traffic normal",0,W
+report: fire engine with flashing lights on the south approach,1,S
+light traffic from south,0,S
+Info: fire engine approaching from the east,1,E
+Alert: queue of school buss building on the west,0,W
+Urgent: ambulance arriving from the west,1,W
+Report: a few cars waiting on the east side,0,E
+"update - siren heard, fire engine on the east road",1,E
+update - cyclist broke down on the south approach,0,S
+emergency! emergency vehicle heading to the junction from south,1,S
+Info: slow moving taxis on the east road,0,E
+update - urgent: fire engine arriving from the west,1,W
+Pedestrians crossing at the north arm,0,N
+Update - please give way to the emergency vehicle on the south lane,1,S
+update - pedestrians crossing at the north arm,0,N
+alert: police car rushing to the junction from the west,1,W
+"Report: fire station is near the north road, traffic normal",0,N
+report: emergency! rescue van heading to the junction from north,1,N
+road is clear on the east side,0,E
+"alert: siren heard, emergency vehicle on the north road",1,N
+Report: cyclist parked near the south junction,0,S
+"Report: police car responding, entering from the west",1,W
+info: light traffic from south,0,S
+info: urgent: fire truck arriving from the south,1,S
+police officer directing traffic on the west road,0,W
+Emergency! fire engine heading to the junction from east,1,E
+report: light traffic from north,0,N
+Ambulance rushing to the junction from the west,1,W
+light traffic from east,0,E
+report: emergency! police van heading to the junction from east,1,E
+light traffic from west,0,W
+"info: siren heard, fire truck on the north road",1,N
+Alert: police officer directing traffic on the north road,0,N
+report: police van with flashing lights on the east approach,1,E
+Queue of delivery vans building on the east,0,E
+emergency vehicle coming from east side with siren on,1,E
+"ambulance station on the south side, road clear",0,S
+Info: fire engine with flashing lights on the north approach,1,N
+Road is clear on the east side,0,E
+"Info: siren heard, fire engine on the south road",1,S
+heavy traffic on the west road,0,W
+update - emergency vehicle with flashing lights on the north approach,1,N
+school bus parked near the north junction,0,N
+please give way to the emergency vehicle on the north lane,1,N
+update - heavy traffic on the west road,0,W
+Report: medical response vehicle rushing to the junction from the north,1,N
+info: heavy traffic on the east road,0,E
+Clear the north road for the medical response vehicle,1,N
+"Report: fire station is near the east road, traffic normal",0,E
+fire brigade vehicle with flashing lights on the north approach,1,N
+Alert: bus stopped at the south lane,0,S
+"police van responding, entering from the east",1,E
+Police officer directing traffic on the east road,0,E
+update - rescue van coming from west side with siren on,1,W
+Heavy traffic on the east road,0,E
+Clear the north road for the rescue van,1,N
+update - slow moving cyclists on the east road,0,E
+info: police van rushing to the junction from the east,1,E
+"update - ambulance station on the west side, road clear",0,W
+Clear the south road for the paramedic car,1,S
+"alert: fire station is near the west road, traffic normal",0,W
+"info: siren heard, police van on the north road",1,N
+Update - police officer directing traffic on the north road,0,N
+emergency! ambulance heading to the junction from east,1,E
+report: slow moving tractors on the east road,0,E
+update - emergency! fire engine heading to the junction from north,1,N
+heavy traffic on the north road,0,N
+emergency vehicle coming from west side with siren on,1,W
+heavy traffic on the east road,0,E
+update - please give way to the medical response vehicle on the north lane,1,N
+school bus broke down on the west approach,0,W
+"rescue van responding, entering from the east",1,E
+"fire station is near the west road, traffic normal",0,W
+info: paramedic car approaching from the north,1,N
+light traffic from north,0,N
+fire engine approaching from the east,1,E
+heavy traffic on the east road,0,E
+Please give way to the emergency vehicle on the east lane,1,E
+pedestrians crossing at the east arm,0,E
+Police car coming from south side with siren on,1,S
+info: queue of buss building on the north,0,N
+"Alert: police van responding, entering from the east",1,E
+"report: fire station is near the north road, traffic normal",0,N
+clear the west road for the fire engine,1,W
+Road is clear on the east side,0,E
+alert: emergency! paramedic car heading to the junction from east,1,E
+Cyclist stopped at the north lane,0,N
+info: urgent: fire engine arriving from the west,1,W
+"Fire station is near the south road, traffic normal",0,S
+please give way to the medical response vehicle on the west lane,1,W
+alert: traffic moving smoothly from the north,0,N
+Ambulance approaching from the east,1,E
+"Report: fire station is near the north road, traffic normal",0,N
+fire engine rushing to the junction from the east,1,E
+update - heavy traffic on the west road,0,W
+report: clear the west road for the fire brigade vehicle,1,W
+info: a few cars waiting on the north side,0,N
+"Siren heard, police car on the west road",1,W
+Road is clear on the south side,0,S
+info: paramedic car rushing to the junction from the west,1,W
+light traffic from south,0,S
+"alert: siren heard, rescue van on the east road",1,E
+a few cyclists waiting on the east side,0,E
+info: please give way to the medical response vehicle on the south lane,1,S
+"fire station is near the north road, traffic normal",0,N
+update - emergency! fire brigade vehicle heading to the junction from east,1,E
+update - truck parked near the west junction,0,W
+fire brigade vehicle with flashing lights on the north approach,1,N
+light traffic from north,0,N
+"Siren heard, fire engine on the west road",1,W
+Report: slow moving buss on the north road,0,N
+Alert: please give way to the fire truck on the west lane,1,W
+queue of taxis building on the south,0,S
+alert: police van rushing to the junction from the west,1,W
+road is clear on the north side,0,N
+police car with flashing lights on the south approach,1,S
+update - taxi stopped at the south lane,0,S
+report: clear the north road for the fire truck,1,N
+Alert: road is clear on the north side,0,N
+alert: emergency! police car heading to the junction from north,1,N
+Report: delivery van waiting for passengers on the north road,0,N
+"ambulance responding, entering from the west",1,W
+police officer directing traffic on the south road,0,S
+report: fire truck with flashing lights on the east approach,1,E
+Delivery van stopped at the south lane,0,S
+update - please give way to the police car on the west lane,1,W
